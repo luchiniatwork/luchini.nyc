@@ -3,7 +3,7 @@ title: "Your brain is still vibrating"
 layout: post
 date: 2026-12-10
 tags: ["technology", "management", "life"]
-draft: true
+draft: false
 ---
 
 Last Friday I spent nearly five hours straight orchestrating AI agents. I was jumping from session to session — ten, maybe sixteen different threads running in parallel — trapped in a non-stop loop of questions and orders. Why this? Why that? Change this, do that, try again.

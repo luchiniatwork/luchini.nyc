@@ -2,7 +2,7 @@
 
 - Planned post: `2026-12-10-your-brain-is-still-vibrating` (date prefix is a placeholder — set to actual publish date)
 - Archetype guess: **Lesson** (recent-event cold open -> personal anecdote -> mechanism & research -> takeaway), carrying warmth from the Personal essay register.
-- Status: handed off (first draft written 2026-12-10, `draft: true`, awaiting author review)
+- Status: published (2026-12-10, `draft: false`)
 - Started: 2026-12-10
 
 ## Research questions
