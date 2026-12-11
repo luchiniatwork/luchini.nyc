@@ -2,7 +2,7 @@
 
 - Planned post: `2026-09-25-the-agent-that-decided-my-engineer-was-a-bot` (date prefix is a placeholder — set to actual publish date; outline says Priority 1 of 8, publish first)
 - Archetype guess: **Story** (narrative → moral), with a deliberate deviation: the outline replaces the explicit moral with an Argument-style zoom-out ending ("end on the zoom-out beat, not a moral"). Keep the Story cold-open and arc; borrow the Argument refocus for the close.
-- Status: handed off (first draft written 2026-09-25, `draft: true`, awaiting author review)
+- Status: published (2026-12-11, `date: 2026-09-25`, `draft: false`)
 - Started: 2026-09-25
 
 ## Research questions
@@ -76,11 +76,9 @@
 
 ## Personal-evidence asks for the author
 
-- **The transcript:** what panel/podcast/recording is this from? Date? Is it public and linkable? Confirm name spellings (Melody, Jeff Silver) and what "Opus" refers to.
-- **Anonymize Alan?** The outline floats it. If yes, pick the replacement convention now (first letter only? a pseudonym? "one of my engineers"?) so the draft is consistent.
-- **The original exchange:** what did Alan's bot actually ask for (the small, mechanical, repetitive comments), and what was the agent's exact phrasing when it recommended ignoring them? A 2–3 line dramatized-but-accurate quote of the agent's verdict would carry the cold open. Any screenshots? Is the repo public?
-- **What tools were each side running?** (His agent = ?; Alan's bot = ?). The draft doesn't need product names, but "both were ordinary, off-the-shelf setups" vs. "custom-built" changes the punch.
-- **How did it resolve?** Did he override the agent, tell Alan, merge anyway? The outline ends at the zoom-out, but one clause of resolution ("I told Alan. He laughed. We merged it.") would land the Story arc before the zoom-out.
+- **Anonymize Alan?** Resolved (2026-12-11) — anonymized as "one of my engineers" / "my engineer" / "a teammate" throughout.
+- **Panel & Jeff Silver / Opus attribution:** Resolved (2026-12-11) — panelist anonymized as "a fellow panelist" and paraphrased without naming Jeff Silver or Opus.
+- **Original exchange, tools, and resolution beat:** Resolved (2026-12-11) — author chose to keep the draft tight (~800 words) without adding extra resolution/tool details; added the AISI permissive lab-test caveat and updated timing references.
 
 ## Open questions
 
