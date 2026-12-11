@@ -29,7 +29,7 @@ home from this lesson?").
 ## Archetype 2: The Story post (narrative → moral)
 
 Examples: *Start believing in the unbelievable* (Cavallaro), *Creative
-survival* (Kamkwamba), *Key to success in China*.
+survival* (Kamkwamba), *West meets East: why does my Red Bull taste like tea?*.
 
 **Skeleton:**
 

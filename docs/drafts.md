@@ -11,7 +11,7 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
   - `2009-05-20-west-meets-east-why-does-my-redbull-taste-like-tea.md` (updated 2026-09-18)
   - `2008-05-06-are-you-part-of-a-cargo-cult.md` (updated 2026-09-18)
 - **Scheduled test fixture (1):** `2099-01-01-scheduled-test-fixture.md`
-- **Drafts (44):** cataloged below across five tiers.
+- **Drafts (43):** cataloged below across five tiers.
 
 ### Consolidation Actions Completed (2026-12-11)
 
@@ -20,8 +20,9 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
   - `2018-03-21-language-comparison.md`
   - `2018-04-05-georgia-death-race-2018-recap.md`
 - Removed superseded duplicate `2018-03-05-testing-the-data-layer-of-applications.md` (its earlier 687-word outline was folded into and expanded by `2018-03-05-how-to-avoid-headaches-when-integrating-service-providers-and-consumers.md`).
+- Retired superseded duplicate `2009-12-14-key-to-success-in-china.md` (all 9 paragraphs overlapped verbatim or near-verbatim with the published `2009-05-20-west-meets-east-why-does-my-redbull-taste-like-tea.md`, with no unique ideas lost).
 - Fixed the `planning-is-a-guessing-game` slug collision by renaming `2007-08-11-planning-is-a-guessing-game.md` (*"Whose side are IT managers?"*) to `2007-08-11-whose-side-are-it-managers.md` (matching the existing cross-link in `2007-08-13-custom-code-the-source-of-all-evil.md`).
-- Verified all 50 post files parse cleanly with zero slug collisions, zero date/filename mismatches, and zero broken local image links.
+- Verified all 49 post files parse cleanly with zero slug collisions, zero date/filename mismatches, and zero broken local image links.
 
 ### Workflow When Picking One Up
 
@@ -32,7 +33,7 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ---
 
-## Tier 1 — Strong 2026 Refresh Candidates (12)
+## Tier 1 — Strong 2026 Refresh Candidates (11)
 
 Complete 2007–2010 posts with strong hooks and timeless theses that map naturally onto 2026 tech, AI, and engineering leadership (same mold as the Sept 2026 batch of 3).
 
@@ -49,7 +50,6 @@ Complete 2007–2010 posts with strong hooks and timeless theses that map natura
 | `2007-08-03-imagination.md` | ~590 | `technology`, `life` | NetHack vs. photorealistic 3D graphics (2 local images); strong AI-generated-media / imagination angle. |
 | `2009-07-06-creative-survival.md` | ~488 | `management`, `business` | Resourcefulness under constraints (Brazil / creative survival). |
 | `2008-10-10-there-are-no-geniuses.md` | ~489 | `finland`, `life` | Continuous learning and Finland's education model. |
-| `2009-12-14-key-to-success-in-china.md` | ~606 | `business`, `china` | Companion to published *Red Bull / China* post (note: opens with the same Coca-Cola China stat; coordinate to avoid repetition). |
 
 ---
 
