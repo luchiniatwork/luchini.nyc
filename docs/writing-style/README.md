@@ -34,6 +34,7 @@ If you remember only five rules:
 | [post-anatomy.md](./post-anatomy.md) | The five post archetypes with skeletons, opening/closing catalog, heading and title conventions |
 | [phrasebook.md](./phrasebook.md) | Signature phrases and constructions with real quoted examples and usage guidance |
 | [ghostwriter-playbook.md](./ghostwriter-playbook.md) | End-to-end workflow, do/don't list, pre-publication checklist, file mechanics, and the updated-repost convention |
+| [social-playbook.md](./social-playbook.md) | Adapting finished posts for LinkedIn, X, and Threads: standalone rules, anti-slop ban list, platform specs, and two-wave cadence |
 
 ## How to use this guide
 
@@ -44,3 +45,5 @@ If you remember only five rules:
   `phrasebook.md`; check rhythm and signature moves.
 - **Updating an old post for republication?** Follow the repost convention in
   `ghostwriter-playbook.md` (editor's note + `updated:` frontmatter).
+- **Distributing a post on social media?** Use `social-playbook.md` together
+  with the `luchini-social-distribution` skill.
