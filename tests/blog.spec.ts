@@ -82,7 +82,9 @@ test.describe("single post (dev)", () => {
   });
 
   test("renders table of contents with working anchors", async ({ page }) => {
-    await page.goto(`${DEV}/posts/testing-the-data-layer-of-applications`);
+    await page.goto(
+      `${DEV}/posts/how-to-avoid-headaches-when-integrating-service-providers-and-consumers`,
+    );
 
     await expect(page.locator(".collapse-title")).toHaveText("Contents");
 
@@ -101,7 +103,7 @@ test.describe("tag pages (dev)", () => {
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
       "clojure",
     );
-    await expect(page.locator("[data-post-card]")).toHaveCount(2);
+    await expect(page.locator("[data-post-card]")).toHaveCount(3);
   });
 
   test("unknown tag shows the not-found state", async ({ page }) => {
