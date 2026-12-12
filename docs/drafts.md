@@ -4,9 +4,10 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ## Current Snapshot
 
-- **Published (14):**
+- **Published (15):**
   - `2026-12-10-your-brain-is-still-vibrating.md`
   - `2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`
+  - `2018-03-07-12-things-i-learned-evangelizing-clojure-at-work.md` (updated 2026-12-11)
   - `2010-06-16-the-unhealthy-love-for-multitasking.md` (updated 2026-12-11)
   - `2009-11-24-delegation-should-be-a-sign-of-trust.md` (updated 2026-12-11)
   - `2009-10-09-disconnect-urgency-from-importance.md` (updated 2026-09-18)
@@ -20,7 +21,7 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
   - `2008-01-10-timeboxing-requires-brave-mentality-and-guts.md` (updated 2026-12-11)
   - `2007-08-03-imagination.md` (updated 2026-12-11)
 - **Scheduled test fixture (1):** `2099-01-01-scheduled-test-fixture.md`
-- **Drafts (34):** cataloged below across five tiers.
+- **Drafts (33):** cataloged below across five tiers.
 
 ### Consolidation Actions Completed (2026-12-11)
 
@@ -53,13 +54,12 @@ Complete 2007–2010 posts with strong hooks and timeless theses that map natura
 
 ---
 
-## Tier 2 — Complete 2018 Posts (2)
+## Tier 2 — Complete 2018 Posts (1)
 
 Structurally complete 2018 posts that mainly need light copy-editing, link checks, and an optional retrospective note before publishing.
 
 | File | Words | Tags | Notes |
 | --- | ---: | --- | --- |
-| `2018-03-07-12-things-i-learned-evangelizing-clojure-at-work.md` | ~1,345 | `technology`, `clojure` | Complete long-form practitioner list. Fix title typo (`"12 thing"` → `"12 things"`). |
 | `2018-03-04-digital-archeology.md` | ~574 | `technology`, `life` | Personal essay on recovering old writing/digital artifacts; charming meta-piece for the revitalized blog. |
 
 ---
