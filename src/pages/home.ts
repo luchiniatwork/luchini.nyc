@@ -26,6 +26,9 @@ export async function homePage(): Promise<string> {
             and more. 20+ years bridging business and technology across 4 continents.
           </p>
           <div class="flex flex-wrap gap-3">
+            <a href="/posts" class="btn btn-outline">
+              Writing
+            </a>
             <a href="/open-source" class="btn btn-outline">
               Open source
             </a>

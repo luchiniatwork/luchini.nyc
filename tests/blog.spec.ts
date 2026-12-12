@@ -21,6 +21,22 @@ test.describe("navigation", () => {
       page.getByRole("navigation").getByRole("link", { name: "Writing" }),
     ).toHaveClass(/btn-active/);
   });
+
+  test("homepage hero shows Writing, Open source, and Awards CTAs", async ({
+    page,
+  }) => {
+    await page.goto(`${DEV}/`);
+
+    const heroCtas = page.locator("main section").first().locator("a.btn");
+    await expect(heroCtas).toHaveText(["Writing", "Open source", "Awards"]);
+    await expect(heroCtas.nth(0)).toHaveAttribute("href", "/posts");
+    await expect(heroCtas.nth(1)).toHaveAttribute("href", "/open-source");
+    await expect(heroCtas.nth(2)).toHaveAttribute("href", "/awards");
+
+    await heroCtas.nth(0).click();
+    await page.waitForURL("**/posts");
+    await expect(page.getByRole("heading", { name: "Writing" })).toBeVisible();
+  });
 });
 
 test.describe("blog archive (dev: drafts visible)", () => {
