@@ -4,10 +4,11 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ## Current Snapshot
 
-- **Published (13):**
+- **Published (14):**
   - `2026-12-10-your-brain-is-still-vibrating.md`
   - `2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`
   - `2010-06-16-the-unhealthy-love-for-multitasking.md` (updated 2026-12-11)
+  - `2009-11-24-delegation-should-be-a-sign-of-trust.md` (updated 2026-12-11)
   - `2009-10-09-disconnect-urgency-from-importance.md` (updated 2026-09-18)
   - `2009-07-06-creative-survival.md` (updated 2026-12-11)
   - `2009-05-20-west-meets-east-why-does-my-redbull-taste-like-tea.md` (updated 2026-09-18)
@@ -19,7 +20,7 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
   - `2008-01-10-timeboxing-requires-brave-mentality-and-guts.md` (updated 2026-12-11)
   - `2007-08-03-imagination.md` (updated 2026-12-11)
 - **Scheduled test fixture (1):** `2099-01-01-scheduled-test-fixture.md`
-- **Drafts (35):** cataloged below across five tiers.
+- **Drafts (34):** cataloged below across five tiers.
 
 ### Consolidation Actions Completed (2026-12-11)
 
@@ -41,13 +42,12 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ---
 
-## Tier 1 — Strong 2026 Refresh Candidates (3)
+## Tier 1 — Strong 2026 Refresh Candidates (2)
 
 Complete 2007–2010 posts with strong hooks and timeless theses that map naturally onto 2026 tech, AI, and engineering leadership (same mold as the Sept 2026 batch of 3).
 
 | File | Words | Tags | Notes / 2026 Angle |
 | --- | ---: | --- | --- |
-| `2009-11-24-delegation-should-be-a-sign-of-trust.md` | ~390 | `management`, `business` | Direct follow-up to published *Disconnect urgency from importance*. Fix legacy relative link `[1]: ../../posts/2009-10-09-disconnect-urgency-from-importance/` → `/posts/disconnect-urgency-from-importance`. |
 | `2007-11-09-the-email-to-everybody.md` | ~432 | `management`, `life` | Coins the "black hole" syndrome; maps directly to Slack/Teams/AI notification overload. |
 | `2008-11-16-planning-is-a-guessing-game.md` | ~536 | `management`, `life` | Planning vs. adapting under uncertainty. |
 
