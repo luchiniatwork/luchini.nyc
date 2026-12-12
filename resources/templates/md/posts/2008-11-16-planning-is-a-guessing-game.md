@@ -3,23 +3,58 @@ title: "Planning for the future is a guessing game"
 layout: post
 date: 2008-11-16
 tags: ["management", "life"]
-draft: true
+draft: false
+updated: 2026-12-11
 ---
+
+*First drafted in 2008, completed around 2010 — as the Rework citation and Kanban mention give away. Updated in December 2026: the guesses expire even faster now.*
 
 In my first draft of this article, the opening sentence was "Planning is dangerous". But I decided to change it, as I do not want to sound like I am completely against planning.
 
-Planning is good. It is definitely needed for healthy work. You certainly benefit from having a rough direction and a plan of how to get there, listing more or less the steps required along the way. Please notice I used “rough direction”. The reason behind this is that planning is dangerous.
+Planning is good. It is definitely needed for healthy work. You certainly benefit from having a rough direction and a plan of how to get there, listing more or less the steps required along the way. Please notice I used "rough direction". The reason behind this is that planning is dangerous.
 
-The problem with plans is that they are solid positions anchored in the past. Though people tend to think the other way around. They think, for instance, that they are planning five years into the future, but in fact no-one has developed the powers to foresee the future as of yet.
+The problem with plans is that they are solid positions anchored in the past. Though people tend to think the other way around. They think, for instance, that they are planning five years into the future, but in fact no one has developed the powers to foresee the future as of yet.
 
-When a plan is created, it represents a very limited vision of the future as seen from a certain point in time. As we progress along the timeline, this limited view of the future is a frozen picture from the past – it is a solid position from those old-and-forsaken days. The plan becomes a view from the past, not the future.
+When a plan is created, it represents a very limited vision of the future as seen from a certain point in time. As we progress along the timeline, this limited view of the future is a frozen picture from the past — it is a solid position from those old-and-forsaken days. The plan becomes a view from the past, not the future.
 
-Things change and they change quickly. Staying attached to a plan that represents ideas from six months or one year ago, means that you are looking back, instead of looking forward as you definitely should.
+Things change and they change quickly. Staying attached to a plan that represents ideas from six months or one year ago means that you are looking back, instead of looking forward as you definitely should.
 
-Some argue that plans are living things. It is certainly true and, the longer the plan, the more of a living thing it will be. A one-day plan will hardly change (even though it might). A one-week plan will certainly change a bit, while a one-month plan is probably quite useless after the 10th day. The longer the plan tries to reach, the more useless it becomes. That is why most of the time planning feels like guessing. It should even be called so, according to Jason Fried and David Heinemeir Hansson.
+Some argue that plans are living things. It is certainly true and, the longer the plan, the more of a living thing it will be. A one-day plan will hardly change (even though it might). A one-week plan will certainly change a bit, while a one-month plan is probably quite useless after the 10th day. The longer the plan tries to reach, the more useless it becomes. That is why most of the time planning feels like guessing. It should even be [called so](https://signalvnoise.com/posts/1805-lets-just-call-plans-what-they-are-guesses), according to Jason Fried and David Heinemeier Hansson in [*Rework*](https://www.penguinrandomhouse.com/books/56502/rework-by-jason-fried-and-david-heinemeier-hansson/).
 
-Even a supposedly safe one-day plan may fall onto this guessing category. You plan - or guess - that you will be able to take part in all the meetings set up for the day, but a family emergency might force you to step away from your initial plan/guess. The family issue represents the present, while your initial plan from the morning was just rough guess work of what would eventually happen along that day.
+Even a supposedly safe one-day plan may fall into this guessing category. You plan — or guess — that you will be able to take part in all the meetings set up for the day, but a family emergency might force you to step away from your initial plan/guess. The family issue represents the present, while your initial plan from the morning was just rough guesswork of what would eventually happen along that day.
 
-It is no surprise that the software development industry has quickly adopted tools like Scrum with its one-iteration plans. Longer than one-iteration plans are supposed to work only as very rough guidelines. What matters is the average two-week period that an iteration takes. Things change so quickly that trying to see too far into the future is futile. In some software projects even the two-week iteration buffer generated by Scrum may not be enough. This might still be a too long of a plan/guess. That's why some teams have started to experiment with Kanban.
+It is no surprise that the software development industry has quickly adopted tools like Scrum with its one-iteration plans. Longer than one-iteration plans are supposed to work only as very rough guidelines. What matters is the average two-week period that an iteration takes. Things change so quickly that trying to see too far into the future is futile. In some software projects even the two-week iteration buffer generated by Scrum may not be enough. This might still be too long of a plan/guess. That's why some teams have started to experiment with Kanban.
 
-Both, Kanban and Scrum, do not ditch planning, as some people mistakenly believe. They simply put planning under the correct perspective. They realize that long term planning is dangerous and they keep the team guesses on the now instead of on the past.
+Neither Kanban nor Scrum ditches planning, as some people mistakenly believe. They simply put planning under the correct perspective. They realize that long-term planning is dangerous and they keep the team's guesses on the now instead of on the past.
+
+## Science and data backed up the hunch
+
+What I was describing mostly from gut feel back then already had a proper name in psychology: the *planning fallacy*, coined by Daniel Kahneman and Amos Tversky in 1979 ([first circulated as a 1977 technical report](https://archive.org/details/DTIC_ADA047747)). When we estimate a project, we lock onto the "inside view" — a clean mental movie where everything goes according to our script — and ignore the base rate of how similar projects actually went.
+
+Take [Roger Buehler, Dale Griffin, and Michael Ross's 1994 study](https://web.mit.edu/curhan/www/docs/Articles/biases/67_J_Personality_and_Social_Psychology_366,_1994.pdf), for example. They asked university seniors to predict when they would finish their honors theses. On average, the students' realistic best guess was 33.9 days, and their worst-case estimate — "if everything went as poorly as it possibly could" — was 48.6 days. Actual average completion time? 55.5 days. Fewer than a third finished by their realistic guess, and less than half beat their own worst-case scenario.
+
+If you think seasoned executives with spreadsheets do better, think again. Oxford professor Bent Flyvbjerg and Dan Gardner compiled a database of more than 16,000 major projects — bridges, dams, IT systems, Olympic venues — and reported the verdict in [Harvard Business Review](https://hbr.org/2023/01/how-frank-gehry-delivers-on-time-and-on-budget): only 8.5% were delivered on time and on budget, and a mere 0.5% hit time, budget, and expected benefits.
+
+One in two hundred.
+
+Software carries an extra sting. In an earlier [study of 1,471 large IT projects](https://hbr.org/2011/09/why-your-it-project-may-be-riskier-than-you-think), Flyvbjerg and Alexander Budzier found an average cost overrun of 27%, hiding a brutal fat tail: one in six projects was a "black swan" averaging a 200% cost overrun and nearly 70% schedule delay. Even outside software, decades of forecasting tournaments led Philip Tetlock to [a sobering ceiling](https://www.edge.org/conversation/philip_tetlock-a-short-course-in-superforecasting): once political analysts try to forecast much beyond one year, they barely beat chance.
+
+## When even two weeks feels like the past
+
+Back then, pointing at Kanban felt like a niche observation — [David J. Anderson's Kanban Method](https://djaa.com/brief-history-kanban-knowledge-work/) and Henrik Kniberg and Mattias Skarin's [*Kanban and Scrum*](https://www.infoq.com/minibooks/kanban-scrum-minibook/) were only just entering the mainstream, and a two-week Scrum sprint already looked aggressively short compared to annual Gantt charts.
+
+In 2026, the ground underneath our plans moves on a completely different clock.
+
+Consider how fast the tools themselves are shifting. Researchers at METR began measuring the length of verifiable software tasks that AI agents can finish autonomously with 50% reliability. In their [March 2025 paper](https://arxiv.org/abs/2503.14499), that task horizon was doubling roughly every seven months (around one hour for frontier models at the time). By [January 2026](https://metr.org/blog/2026-01-29-time-horizon-1-1/), the post-2023 doubling time had tightened to roughly 4.3 months, and by [November 2026](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update), models had saturated the 30-hour benchmark suite while combined horizons were doubling every 3.6 months.
+
+Do the math on a twelve-month software roadmap in that environment. Before your annual plan reaches Q4, the capabilities of the tools building it have doubled two or three times — four to eight times further ahead than the day you froze the slide deck. Even a six-month roadmap now ages like a five-year plan used to. As Thoughtworks put it in [an October 2026 conversation with Martin Fowler](https://www.thoughtworks.com/en-us/insights/articles/quality-is-speed-AI-era), long roadmaps only worked when the tools, market, and assumptions underneath stayed still long enough to plan around them. They do not anymore.
+
+And that puts pressure on Scrum's two-week horizon, too. When coding agents can turn an afternoon into a working prototype or a merged pull request, locking a team's scope for fourteen days can easily turn a sprint board into another photograph from the past.
+
+Does that mean we throw away discipline and just let agents ship at maximum speed? Hardly. The [2025 DORA Report](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report), surveying nearly 5,000 technology professionals (90% of whom now use AI at work), found that AI acts as an amplifier: it lifts delivery throughput, yet still drags down delivery stability when teams lack fast feedback loops. Their cure — [working in small batches](https://dora.dev/capabilities/working-in-small-batches/) measured in hours or a couple of days, verified continuously — is the exact lesson of Kanban pushed to its logical conclusion. Speed without small batches just lets you ship a bad guess faster.
+
+I must confess that knowing all this does not make me immune to the comfort of a neat roadmap. There is something deeply soothing about drawing boxes across the next two quarters and pretending the future has agreed to stay put (it never has).
+
+The cure is still the same one I stumbled onto eighteen years ago, just running on a tighter loop: keep your direction clear, keep your commitments small, and treat every plan as a live hypothesis waiting to collide with reality.
+
+So the next time someone asks for your five-year plan — or even your six-month roadmap — ask yourself one simple question: are you steering by today's reality, or by a photograph from the past?
