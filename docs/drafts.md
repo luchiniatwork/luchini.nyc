@@ -4,7 +4,7 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ## Current Snapshot
 
-- **Published (16):**
+- **Published (17):**
   - `2026-12-10-your-brain-is-still-vibrating.md`
   - `2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`
   - `2018-03-07-12-things-i-learned-evangelizing-clojure-at-work.md` (updated 2026-12-11)
@@ -20,9 +20,10 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
   - `2008-04-10-start-believing-the-unbelievable.md` (updated 2026-12-11)
   - `2008-02-20-the-art-of-decision-making.md` (updated 2026-12-11)
   - `2008-01-10-timeboxing-requires-brave-mentality-and-guts.md` (updated 2026-12-11)
+  - `2007-11-09-the-email-to-everybody.md` (updated 2026-12-11)
   - `2007-08-03-imagination.md` (updated 2026-12-11)
 - **Scheduled test fixture (1):** `2099-01-01-scheduled-test-fixture.md`
-- **Drafts (32):** cataloged below across five tiers.
+- **Drafts (31):** cataloged below across five tiers.
 
 ### Consolidation Actions Completed (2026-12-11)
 
@@ -44,13 +45,11 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ---
 
-## Tier 1 — Strong 2026 Refresh Candidates (1)
+## Tier 1 — Strong 2026 Refresh Candidates (0)
 
 Complete 2007–2010 posts with strong hooks and timeless theses that map naturally onto 2026 tech, AI, and engineering leadership (same mold as the Sept 2026 batch of 3).
 
-| File | Words | Tags | Notes / 2026 Angle |
-| --- | ---: | --- | --- |
-| `2007-11-09-the-email-to-everybody.md` | ~432 | `management`, `life` | Coins the "black hole" syndrome; maps directly to Slack/Teams/AI notification overload. |
+All Tier 1 candidates have been published or retired.
 
 ---
 
