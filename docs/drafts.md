@@ -4,7 +4,7 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ## Current Snapshot
 
-- **Published (9):**
+- **Published (10):**
   - `2026-12-10-your-brain-is-still-vibrating.md`
   - `2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`
   - `2010-06-16-the-unhealthy-love-for-multitasking.md` (updated 2026-12-11)
@@ -14,8 +14,9 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
   - `2008-10-10-there-are-no-geniuses.md` (updated 2026-12-11)
   - `2008-05-06-are-you-part-of-a-cargo-cult.md` (updated 2026-09-18)
   - `2008-04-10-start-believing-the-unbelievable.md` (updated 2026-12-11)
+  - `2007-08-03-imagination.md` (updated 2026-12-11)
 - **Scheduled test fixture (1):** `2099-01-01-scheduled-test-fixture.md`
-- **Drafts (39):** cataloged below across five tiers.
+- **Drafts (38):** cataloged below across five tiers.
 
 ### Consolidation Actions Completed (2026-12-11)
 
@@ -37,7 +38,7 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ---
 
-## Tier 1 — Strong 2026 Refresh Candidates (7)
+## Tier 1 — Strong 2026 Refresh Candidates (6)
 
 Complete 2007–2010 posts with strong hooks and timeless theses that map naturally onto 2026 tech, AI, and engineering leadership (same mold as the Sept 2026 batch of 3).
 
@@ -48,7 +49,6 @@ Complete 2007–2010 posts with strong hooks and timeless theses that map natura
 | `2008-02-20-the-art-of-decision-making.md` | ~605 | `management`, `life` | Hesitation vs. timely decisions; pairs well with fast-moving teams & AI-assisted decisions. |
 | `2008-01-10-timeboxing-requires-brave-mentality-and-guts.md` | ~534 | `management` | Magazine/newspaper deadline analogy for cutting scope and shipping. |
 | `2008-11-16-planning-is-a-guessing-game.md` | ~536 | `management`, `life` | Planning vs. adapting under uncertainty. |
-| `2007-08-03-imagination.md` | ~590 | `technology`, `life` | NetHack vs. photorealistic 3D graphics (2 local images); strong AI-generated-media / imagination angle. |
 | `2009-07-06-creative-survival.md` | ~488 | `management`, `business` | Resourcefulness under constraints (Brazil / creative survival). |
 
 ---
