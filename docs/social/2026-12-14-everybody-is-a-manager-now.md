@@ -1,0 +1,104 @@
+---
+post: resources/templates/md/posts/2026-12-14-everybody-is-a-manager-now.md
+url: https://luchini.nyc/posts/everybody-is-a-manager-now
+targetDate: 2026-12-14
+status: draft
+platforms:
+  linkedin:
+    enabled: true
+    linkMode: first_comment
+  x:
+    enabled: true
+    format: single
+  threads:
+    enabled: true
+    format: single
+    topicTag: "management"
+published:
+  linkedin: null
+  x: null
+  threads: null
+  wave2: null
+---
+
+# Social: Everybody is a manager now
+
+- **Angle (Wave 1):** PCs shrank dedicated typing roles and made everyone their own secretary; AI agents run the same cycle one layer up and turn every individual contributor into a manager.
+- **Angle (Wave 2, optional):** Generative AI crossed 40% adoption in 2 years vs. 12 for the IBM PC — companies had decades to adapt to everyone becoming a secretary, and almost zero runway to teach everyone how to manage.
+
+## LinkedIn
+
+In 1980, office and admin support made up 12.7% of U.S. jobs. Then the personal computer arrived — and full-time typists fell from 282,000 in 2000 to 48,000 in 2025.
+
+The role largely vanished from ordinary desks. The work did not. Everybody simply became their own secretary.
+
+AI agents are running the exact same cycle one layer up. Plenty of brilliant engineers stayed on the individual-contributor track specifically to avoid managing people — only to wake up managing twenty agents before lunch. Clear communication, conflict resolution, delegation, trust calibration, and review gates are no longer corner-office skills.
+
+How long are we going to wait before we start training people for the job they already have?
+
+### LinkedIn first comment
+
+Full post: https://luchini.nyc/posts/everybody-is-a-manager-now
+
+## X
+
+### Post 1
+
+The personal computer didn't eliminate secretarial work — it made everyone their own secretary.
+
+AI agents are running the same cycle one layer up. Plenty of great engineers stayed ICs to avoid managing people, only to wake up managing twenty agents before lunch.
+
+### Post 2
+
+Full post: https://luchini.nyc/posts/everybody-is-a-manager-now
+
+## Threads
+
+### Post 1
+
+The personal computer promised to eliminate the secretary. Dedicated typing roles collapsed — from 282,000 full-time typists in 2000 to 48,000 in 2025 — yet the work never went away. Everybody just became their own secretary.
+
+AI agents are running the exact same cycle one layer up. Plenty of brilliant engineers stayed ICs to avoid managing people, only to wake up managing twenty agents before lunch.
+
+Are we going to start teaching people how to manage the fleets they already run?
+
+## Wave 2 (optional, +7 to +14 days)
+
+### LinkedIn (Wave 2)
+
+Reaching 40% U.S. adoption took personal computers about twelve years. Generative AI blew past it in two — hitting 54.6% of working-age adults by year three, compared to 19.7% for the IBM PC.
+
+The PC revolution felt instant and actually took decades of networks, software, and slow enterprise rewiring. This wave has none of those dependencies.
+
+Organizations had decades to adjust to everyone becoming their own secretary. We are getting a fraction of that runway for everyone becoming a manager of a small fleet of agents.
+
+This time, what is lagging behind is not adoption. It is teaching people how to manage.
+
+#### LinkedIn first comment (Wave 2)
+
+Full piece: https://luchini.nyc/posts/everybody-is-a-manager-now
+
+### X (Wave 2)
+
+#### Post 1
+
+Reaching 40% U.S. adoption took PCs about 12 years. Generative AI blew past it in 2.
+
+Companies had decades to adjust to everyone becoming their own secretary. We have almost zero runway for everyone becoming a manager of a fleet of agents.
+
+#### Post 2
+
+Full piece: https://luchini.nyc/posts/everybody-is-a-manager-now
+
+### Threads (Wave 2)
+
+Reaching 40% adoption took personal computers roughly 12 years. Generative AI crossed it in 2 — hitting 54.6% of working-age U.S. adults by year three, versus 19.7% for the IBM PC.
+
+Companies had decades to adapt to everyone becoming their own secretary. We have almost zero runway for everyone becoming a manager of a fleet of agents.
+
+This time, the lag is not adoption — it is building the management muscle.
+
+## Publish log
+
+<!-- Populated automatically when published via Composio -->
+- Not yet published.

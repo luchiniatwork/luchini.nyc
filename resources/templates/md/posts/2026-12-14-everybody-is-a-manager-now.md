@@ -32,7 +32,7 @@ Watch an engineer working with agents for an hour. They spend less time typing l
 
 It is management.
 
-Everyone now runs a small fleet. Choosing which agents earn a seat in your workflow is hiring; framing the task is setting direction; auditing the output is a performance review; shutting down an agent that creates more rework than value is firing. (Plenty of brilliant engineers spent their whole careers on the individual-contributor track specifically to avoid managing people — only to wake up managing five agents before lunch.)
+Everyone now runs a small fleet. Choosing which agents earn a seat in your workflow is hiring; framing the task is setting direction; auditing the output is a performance review; shutting down an agent that creates more rework than value is firing. (Plenty of brilliant engineers spent their whole careers on the individual-contributor track specifically to avoid managing people — only to wake up managing twenty agents before lunch.)
 
 ## The skills that used to belong to management
 
