@@ -1,8 +1,8 @@
 # Social Distribution Playbook
 
 Operational guide for turning a `luchini.nyc` blog post into platform-native
-posts for LinkedIn, X, and Threads that still sound like the author — never
-like content marketing.
+posts for LinkedIn and X (with Threads turned off by default for now) that
+still sound like the author — never like content marketing.
 
 Read `voice-and-tone.md` first for the core persona. This playbook covers what
 changes (and what must stay intact) when compressing an essay to social scale.
@@ -62,8 +62,8 @@ Reject any draft that contains:
   "Bookmark this!", "Repost to help your network!". Ask a real question or
   end on a clean aphorism.
 - **Hashtag clouds:** None on X; 0–3 understated lowercase tags at most on
-  LinkedIn (default: none); at most one `topic_tag` on Threads (no inline
-  `#hashtag` clutter).
+  LinkedIn (default: none); when Threads is enabled, at most one `topic_tag`
+  (no inline `#hashtag` clutter).
 
 ---
 
@@ -119,7 +119,12 @@ Reject any draft that contains:
      by `https://luchini.nyc/posts/<slug>`.
 - **Formatting:** Short sentences, plain prose, zero hashtags.
 
-### Threads
+### Threads (disabled by default)
+
+> **Status:** Turned off by default for now — active social distribution starts
+> with LinkedIn and X only. Do not draft or publish Threads copy unless
+> explicitly requested. The guidelines below are kept for when Threads is
+> turned back on.
 
 - **Hard limit:** 500 UTF-8 bytes per post (be mindful of curly quotes or em
   dashes, which take 3 bytes each).
@@ -155,7 +160,8 @@ happened since" contrast:
 
 A post shouldn't vanish after launch morning:
 
-- **Wave 1 (Launch day):** Primary angle across LinkedIn, X, and Threads.
+- **Wave 1 (Launch day):** Primary angle across enabled platforms (LinkedIn
+  and X by default; Threads currently turned off).
   Publish *after* the post is live on `https://luchini.nyc/posts/<slug>`
   (scheduled posts go live at `00:00 UTC`; morning US Eastern, e.g. 09:00 ET,
   is a safe default).
@@ -233,10 +239,10 @@ Voice:
 Mechanics & safety:
 
 - [ ] X posts are each ≤ 280 chars (URLs counted as 23 chars)
-- [ ] Threads posts are each ≤ 500 UTF-8 bytes; `topic_tag` (if used) has no
-      periods or `&`
 - [ ] LinkedIn post is ≤ 3,000 chars (target 100–160 words / ~600–1,000 chars;
       default `linkMode: first_comment`)
+- [ ] *(When Threads is enabled)* Threads posts are each ≤ 500 UTF-8 bytes;
+      `topic_tag` (if used) has no periods or `&`
 - [ ] Target URL `https://luchini.nyc/posts/<slug>` is live (HTTP 200) before
       publishing
 - [ ] Draft is explicitly approved by the author before any publish call

@@ -1,6 +1,6 @@
 ---
 name: luchini-social-distribution
-description: Draft, review, and publish social posts (LinkedIn, X, Threads) for luchini.nyc blog posts in the author's voice via Composio MCP. Use when turning a finished, scheduled, or republished blog post into social copy, revising drafts in docs/social/, or publishing approved social posts to LinkedIn, X, or Threads.
+description: Draft, review, and publish social posts (LinkedIn and X; Threads currently disabled by default) for luchini.nyc blog posts in the author's voice via Composio MCP. Use when turning a finished, scheduled, or republished blog post into social copy, revising drafts in docs/social/, or publishing approved social posts to LinkedIn or X (and Threads only when explicitly enabled).
 ---
 
 # Luchini social distribution
@@ -8,8 +8,8 @@ description: Draft, review, and publish social posts (LinkedIn, X, Threads) for 
 Companion skill to `luchini-writing-research` (fact base) and
 `luchini-writing-style` (blog voice and drafting). This skill owns taking a
 finished `luchini.nyc` post and turning it into platform-native social posts
-for LinkedIn, X, and Threads — then publishing approved drafts through the
-Composio MCP server.
+for LinkedIn and X (Threads is currently disabled by default) — then
+publishing approved drafts through the Composio MCP server.
 
 ## When this applies
 
@@ -18,8 +18,8 @@ Composio MCP server.
 - Editing or polishing social drafts in `docs/social/`
 - Drafting a Wave 2 follow-up angle (+7 to +14 days) for an already-published
   post
-- Publishing an approved social draft to LinkedIn, X, and/or Threads via
-  Composio
+- Publishing an approved social draft to LinkedIn and/or X via Composio (and
+  Threads only when explicitly enabled)
 
 Do NOT rewrite the blog post itself under this skill — hand edits back to
 `luchini-writing-style`. And never invent biographical facts, statistics, or
@@ -45,10 +45,10 @@ the author.
    midway, immediately record what succeeded in `published:` (setting
    `status: partial`), stop, and report the exact failure — never blindly
    retry from Post 1 and create duplicates.
-5. **Auth transparency:** LinkedIn and Threads OAuth tokens expire every ~60
-   days. If a Composio toolkit is disconnected or expired, call
-   `COMPOSIO_MANAGE_CONNECTIONS` (`action: "add"`) and return the formatted
-   auth link to the author. Never fabricate success.
+5. **Auth transparency:** LinkedIn OAuth tokens (and Threads, when enabled)
+   expire every ~60 days. If a Composio toolkit is disconnected or expired,
+   call `COMPOSIO_MANAGE_CONNECTIONS` (`action: "add"`) and return the
+   formatted auth link to the author. Never fabricate success.
 
 ## Where social drafts live
 
@@ -97,14 +97,17 @@ Read before drafting (paths relative to the repository root):
      https://luchini.nyc/posts/<slug>`). Reserve a longer thread (3–5 posts,
      `format: thread`) strictly as a fallback in the rare case when a post
      genuinely has too much going on for a single standalone beat.
-   - **Threads:** Single conversational post with `link_attachment`, or a 2–3
-     post chain with link on the final post. Optional single `topicTag` (no
-     periods or `&`).
+   - **Threads (disabled by default):** Leave `platforms.threads.enabled: false`
+     and omit Threads copy unless the author explicitly asks to enable Threads.
+     When explicitly enabled: single conversational post with `link_attachment`,
+     or a 2–3 post chain with link on the final post, plus optional single
+     `topicTag` (no periods or `&`).
 5. **Verify hard length limits mechanically** (do not eyeball):
    - Every X post: **≤ 280 characters** (counting any `https://...` URL as
      **23 characters** via `t.co`).
-   - Every Threads post: **≤ 500 UTF-8 bytes** (`Buffer.byteLength(text, "utf8")`).
    - LinkedIn commentary: **≤ 3,000 characters**.
+   - Every Threads post (when enabled): **≤ 500 UTF-8 bytes**
+     (`Buffer.byteLength(text, "utf8")`).
 6. **Run the anti-slop & voice checklist** from
    `docs/writing-style/social-playbook.md` (no announcement openers, no
    bro-etry, no emoji bullets/🧵👇, no hashtag clouds, no engagement bait).
@@ -121,8 +124,11 @@ or Wave 2, all platforms or a subset).
 1. Read `docs/social/YYYY-MM-DD-slug.md` and confirm:
    - Approval is explicit (`status: approved`, or explicit author sign-off in
      this turn — flip `status: approved` before publishing).
-   - Which enabled platforms are still unpublished (`published.<platform>` is
-     `null`, or `published.wave2.<platform>` for Wave 2).
+   - Which enabled platforms (`platforms.<platform>.enabled: true`) are still
+     unpublished (`published.<platform>` is `null`, or
+     `published.wave2.<platform>` for Wave 2). Skip any platform with
+     `enabled: false` (including `threads` by default) unless the author
+     explicitly asks to enable and publish it.
    - Character/byte limits pass for every post about to be sent.
 2. Check that `https://luchini.nyc/posts/<slug>` returns HTTP 200:
    ```bash
@@ -136,7 +142,8 @@ or Wave 2, all platforms or a subset).
 1. Start a Composio session via `COMPOSIO_SEARCH_TOOLS` (with
    `session: { generate_id: true }`) for only the platforms being published,
    or check active accounts via `COMPOSIO_MANAGE_CONNECTIONS`
-   (`action: "list"`) for toolkits `linkedin`, `twitter`, and `threads`.
+   (`action: "list"`) for toolkits `linkedin` and `twitter` (only include
+   `threads` when explicitly enabled).
 2. If any required toolkit has no active connection, call
    `COMPOSIO_MANAGE_CONNECTIONS` (`action: "add"`) for the missing toolkit(s)
    and present the markdown OAuth link(s) to the author. Wait until the
@@ -170,7 +177,7 @@ Execute only the requested, unpublished platforms:
      `docs/social/YYYY-MM-DD-slug.md` (`status: partial`) and stop so the
      remaining posts can be resumed without duplicating earlier ones.
 
-- **Threads (`threads`):**
+- **Threads (`threads` — disabled by default; run only when `platforms.threads.enabled: true` and explicitly requested):**
   1. Publish Post 1 via `THREADS_CREATE_POST` with `media_type: "TEXT"`,
      `user_id: "me"`, `text`, optional `topic_tag` (when non-empty), and
      `link_attachment` (for single-post format; omit on Post 1 if chaining).

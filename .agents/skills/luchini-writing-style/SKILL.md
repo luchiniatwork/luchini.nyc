@@ -136,5 +136,6 @@ its checklist.
   in `docs/research/`, named after the planned post slug.
 - **Social distribution:** `luchini-social-distribution`
   (`../luchini-social-distribution/SKILL.md`) turns finished, scheduled, or
-  republished posts into platform-native LinkedIn, X, and Threads drafts in
-  `docs/social/` and publishes approved drafts via Composio MCP.
+  republished posts into platform-native LinkedIn and X drafts (with Threads
+  disabled by default) in `docs/social/` and publishes approved drafts via
+  Composio MCP.

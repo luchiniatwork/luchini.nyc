@@ -23,6 +23,10 @@ Each file carries a YAML frontmatter block tracking approval and delivery:
 
 ## File template
 
+Active platforms default to **LinkedIn** and **X**. **Threads** is kept turned
+off by default (`enabled: false`) — omit Threads draft sections unless
+explicitly enabled for a post.
+
 Use this template for every new file in `docs/social/YYYY-MM-DD-slug.md`:
 
 ```markdown
@@ -39,7 +43,7 @@ platforms:
     enabled: true
     format: single # single (default: standalone post + link reply) | thread (rare fallback)
   threads:
-    enabled: true
+    enabled: false # disabled by default for now
     format: single # single | chain
     topicTag: "" # optional, 1-50 chars, no periods or &
 published:
@@ -73,12 +77,7 @@ Full post: https://luchini.nyc/posts/slug
 Full post: https://luchini.nyc/posts/slug
 
 <!-- Fallback only when format: thread (rare): expand Posts 1..N-1 with beats and put the URL in Post N -->
-
-## Threads
-
-### Post 1
-
-<Conversational standalone take <= 500 UTF-8 bytes; link attached via link_attachment>
+<!-- Threads is disabled by default; add a ## Threads section only when platforms.threads.enabled is true -->
 
 ## Wave 2 (optional, +7 to +14 days)
 
@@ -100,9 +99,7 @@ Full piece: https://luchini.nyc/posts/slug
 
 Full piece: https://luchini.nyc/posts/slug
 
-### Threads (Wave 2)
-
-<Short conversational follow-up>
+<!-- Add ### Threads (Wave 2) only when platforms.threads.enabled is true -->
 
 ## Publish log
 
@@ -125,10 +122,7 @@ published:
     ids: ["1900000000000000001", "1900000000000000002", "1900000000000000003"]
     url: "https://x.com/i/web/status/1900000000000000001"
     publishedAt: "2026-10-05T13:01:12Z"
-  threads:
-    ids: ["1800000000000000001"]
-    url: "https://www.threads.net/t/..."
-    publishedAt: "2026-10-05T13:01:45Z"
+  threads: null # when enabled: { ids: [...], url: "https://www.threads.net/t/...", publishedAt: "..." }
 ```
 
 Keeping IDs in git makes retries safe and gives a permanent distribution

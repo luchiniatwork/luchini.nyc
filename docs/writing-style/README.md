@@ -34,7 +34,7 @@ If you remember only five rules:
 | [post-anatomy.md](./post-anatomy.md) | The five post archetypes with skeletons, opening/closing catalog, heading and title conventions |
 | [phrasebook.md](./phrasebook.md) | Signature phrases and constructions with real quoted examples and usage guidance |
 | [ghostwriter-playbook.md](./ghostwriter-playbook.md) | End-to-end workflow, do/don't list, pre-publication checklist, file mechanics, and the updated-repost convention |
-| [social-playbook.md](./social-playbook.md) | Adapting finished posts for LinkedIn, X, and Threads: standalone rules, anti-slop ban list, platform specs, and two-wave cadence |
+| [social-playbook.md](./social-playbook.md) | Adapting finished posts for LinkedIn and X (Threads currently disabled by default): standalone rules, anti-slop ban list, platform specs, and two-wave cadence |
 
 ## How to use this guide
 
