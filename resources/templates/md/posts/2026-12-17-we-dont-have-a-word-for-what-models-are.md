@@ -1,7 +1,7 @@
 ---
 title: "We don't have a word for what models are"
 layout: post
-date: 2026-12-12
+date: 2026-12-17
 tags: ["technology", "management"]
 draft: true
 ---

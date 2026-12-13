@@ -1,6 +1,6 @@
 # Research: We Don't Have a Word for What Models Are
 
-- Planned post: `2026-12-12-we-dont-have-a-word-for-what-models-are` (date prefix is a placeholder — set to actual publish date)
+- Planned post: `2026-12-17-we-dont-have-a-word-for-what-models-are` (projected launch date: Thursday, December 17, 2026; still `draft: true`)
 - Archetype guess: **Argument** (phenomenon & missing vocabulary -> why existing words fail -> the six-part spec & near-misses -> *mētis* as the right old word -> practical payoff & steel-manning -> closing aphorism/question).
 - Status: ready to draft
 - Started: 2026-12-12
