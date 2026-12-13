@@ -3,7 +3,7 @@ title: "We don't have a word for what models are"
 layout: post
 date: 2026-12-17
 tags: ["technology", "management"]
-draft: true
+draft: false
 ---
 
 Spend enough hours working closely with an AI agent and you develop an unmistakable feel for it. Not just how capable it is — *how it moves*. You start to sense when it is about to over-engineer a simple fix, when it will find a sideways shortcut you never would have considered, and when it is quietly bluffing rather than admitting it does not know.

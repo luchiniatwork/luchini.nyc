@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-17-we-dont-have-a-word-for-what-models-are.md
 url: https://luchini.nyc/posts/we-dont-have-a-word-for-what-models-are
 targetDate: 2026-12-17
-status: draft
+status: approved
 platforms:
   linkedin:
     enabled: true
