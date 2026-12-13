@@ -135,7 +135,7 @@ or Wave 2, all platforms or a subset).
    curl -sSI -o /dev/null -w "%{http_code}\n" "https://luchini.nyc/posts/<slug>"
    ```
    If it does not return `200`, **stop** and tell the author (likely still
-   `draft: true`, not merged to `prod`, or future-dated and not yet live).
+   `draft: true`, not promoted to `prod`, or future-dated and not yet live).
 
 ### Step 2: Check Composio connections and live schemas
 

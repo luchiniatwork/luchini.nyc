@@ -99,8 +99,9 @@ automatically once the date passes — no redeploy. Dev shows them with a
 date: a post goes live at 00:00 UTC (evening of the prior day in US
 timezones); a time of day cannot be expressed.
 
-The post must merge to `prod` before its date — batch-merging a queue
-of scheduled posts is the intended workflow. Scheduling does not change
+The post must be promoted to `prod` (fast-forwarded from `main`) before
+its date — batching a queue of scheduled posts onto `prod` is the intended
+workflow. Scheduling does not change
 prod-visible counts, so no `tests/blog.spec.ts` updates are needed
 (unlike publishing, per file mechanics above); the committed
 `2099-01-01-scheduled-test-fixture.md` covers the gate.

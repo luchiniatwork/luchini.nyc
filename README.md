@@ -9,7 +9,7 @@ Personal website at [luchini.nyc](https://luchini.nyc).
 - **Styling:** TailwindCSS v4 + DaisyUI (dark theme)
 - **Interactivity:** HTMX for SPA-like navigation
 - **Testing:** Playwright
-- **Deployment:** Fly.io (dev/staging/prod)
+- **Deployment:** Fly.io (dev/prod)
 
 ## Development
 
@@ -59,7 +59,9 @@ Markdown content here...
 
 ## Deployment
 
-CI/CD via GitHub Actions deploys to Fly.io:
-- `main` branch → dev
-- `staging` branch → staging  
-- `prod` branch → production
+CI/CD via GitHub Actions (`.github/workflows/ci.yml`) deploys to Fly.io using a strictly linear git history:
+
+- `main` branch → dev (`luchini-dev` via `fly.dev.toml`)
+- `prod` branch → production (`luchini-prod` via `fly.prod.toml`)
+
+Promote changes to production by fast-forwarding `prod` to `main` and pushing (no merge commits).

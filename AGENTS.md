@@ -23,3 +23,10 @@
 - Pages: `src/pages/*.ts` - return HTML strings
 - Lib: `src/lib/*.ts` - shared utilities (markdown parsing, HTML templates)
 - Content: `resources/templates/md/` - Markdown with EDN frontmatter
+
+## Git & Deployment
+- **Linear history:** Keep git history strictly linear — no merge commits. Rebase branches onto `main` rather than merging; never create merge commits on `main` or `prod`.
+- **Branches & environments** (CI/CD via `.github/workflows/ci.yml` to Fly.io):
+  - `main` → **dev** (`luchini-dev` via `fly.dev.toml`, `NODE_ENV=development`). Pushing to `main` runs CI and deploys to dev.
+  - `prod` → **production** (`luchini-prod` via `fly.prod.toml`, `NODE_ENV=production`). Pushing to `prod` runs CI and deploys to production.
+- **Deploying to production:** Fast-forward `prod` to `main` and push (e.g. `git push origin main:prod`, or `git merge --ff-only main` on `prod` then `git push origin prod`). Never commit directly to `prod` and never merge `main` into `prod` with a merge commit.
