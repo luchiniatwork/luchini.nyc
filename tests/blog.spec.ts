@@ -280,3 +280,195 @@ test.describe("scheduled posts (future-dated)", () => {
     expect(devSitemap).toContain("scheduled-test-fixture");
   });
 });
+
+test.describe("Google Analytics 4", () => {
+  test("dev mode does not inject the GA4 script", async ({ page }) => {
+    await page.goto(`${DEV}/`);
+
+    await expect(
+      page.locator('script[src*="googletagmanager.com/gtag/js"]'),
+    ).toHaveCount(0);
+    const hasGtag = await page.evaluate(
+      () => typeof (window as unknown as { gtag?: unknown }).gtag,
+    );
+    expect(hasGtag).toBe("undefined");
+  });
+
+  test("production tracks initial load and in-site HTMX navigations without duplicates", async ({
+    page,
+  }) => {
+    // Keep the test hermetic and avoid sending hits to Google Analytics
+    await page.route("**/googletagmanager.com/gtag/js*", (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: "application/javascript",
+        body: "",
+      }),
+    );
+    await page.route("**/google-analytics.com/**", (route) =>
+      route.fulfill({ status: 204, body: "" }),
+    );
+
+    const readDataLayer = () =>
+      page.evaluate(() =>
+        (
+          (window as unknown as { dataLayer?: IArguments[] }).dataLayer ?? []
+        ).map((entry) => Array.from(entry)),
+      );
+
+    const readPageViews = async () =>
+      (await readDataLayer())
+        .filter((entry) => entry[0] === "event" && entry[1] === "page_view")
+        .map((entry) => entry[2] as Record<string, string>);
+
+    // 1. Initial load: GA4 tag present, config fires once, no extra manual page_view
+    await page.goto(`${PROD}/`);
+    await expect(
+      page.locator(
+        'script[src="https://www.googletagmanager.com/gtag/js?id=G-C3BX0EC0LK"]',
+      ),
+    ).toHaveCount(1);
+
+    const initialDl = await readDataLayer();
+    expect(
+      initialDl.filter(
+        (entry) => entry[0] === "config" && entry[1] === "G-C3BX0EC0LK",
+      ),
+    ).toHaveLength(1);
+    expect(await readPageViews()).toHaveLength(0);
+
+    // 2. Navbar click (hx-target="#main-content" + hx-select) -> /posts
+    await page
+      .getByRole("navigation")
+      .getByRole("link", { name: "Writing" })
+      .click();
+    await page.waitForURL("**/posts");
+    await expect.poll(async () => (await readPageViews()).length).toBe(1);
+    expect((await readPageViews())[0]).toEqual({
+      page_location: `${PROD}/posts`,
+      page_path: "/posts",
+      page_title: "Writing - Tiago Luchini",
+    });
+
+    // Clicking the current page link again does not emit a duplicate page_view
+    await page
+      .getByRole("navigation")
+      .getByRole("link", { name: "Writing" })
+      .click();
+    await page.waitForTimeout(150);
+    expect(await readPageViews()).toHaveLength(1);
+
+    // 3. Boosted post card click (hx-boost body swap) -> single post
+    const firstPost = page.locator("[data-post-card]").first();
+    const postHref = await firstPost.getAttribute("href");
+    expect(postHref).toMatch(/^\/posts\//);
+    await firstPost.click();
+    await page.waitForURL(`**${postHref}`);
+    await expect.poll(async () => (await readPageViews()).length).toBe(2);
+    const postTitle = await page.title();
+    expect(postTitle).not.toBe("Writing - Tiago Luchini");
+    expect((await readPageViews())[1]).toEqual({
+      page_location: `${PROD}${postHref}`,
+      page_path: postHref,
+      page_title: postTitle,
+    });
+
+    // 4. Navbar click -> /awards
+    await page
+      .getByRole("navigation")
+      .getByRole("link", { name: "Awards" })
+      .click();
+    await page.waitForURL("**/awards");
+    await expect.poll(async () => (await readPageViews()).length).toBe(3);
+    expect((await readPageViews())[2]).toEqual({
+      page_location: `${PROD}/awards`,
+      page_path: "/awards",
+      page_title: "Awards - Tiago Luchini",
+    });
+
+    // 5. Browser back (htmx:historyRestore) -> single post
+    await page.goBack();
+    await page.waitForURL(`**${postHref}`);
+    await expect.poll(async () => (await readPageViews()).length).toBe(4);
+    expect((await readPageViews())[3]).toEqual({
+      page_location: `${PROD}${postHref}`,
+      page_path: postHref,
+      page_title: postTitle,
+    });
+
+    // 6. Browser forward (htmx:historyRestore) -> /awards
+    await page.goForward();
+    await page.waitForURL("**/awards");
+    await expect.poll(async () => (await readPageViews()).length).toBe(5);
+    expect((await readPageViews())[4]).toEqual({
+      page_location: `${PROD}/awards`,
+      page_path: "/awards",
+      page_title: "Awards - Tiago Luchini",
+    });
+  });
+
+  test("hx-boost swaps do not stack duplicate htmx event listeners", async ({
+    page,
+  }) => {
+    await page.route("**/googletagmanager.com/gtag/js*", (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: "application/javascript",
+        body: "",
+      }),
+    );
+
+    await page.addInitScript(() => {
+      const origAdd = EventTarget.prototype.addEventListener;
+      let htmxListenerCount = 0;
+      EventTarget.prototype.addEventListener = function (
+        ...args: Parameters<typeof origAdd>
+      ) {
+        if (typeof args[0] === "string" && args[0].startsWith("htmx:")) {
+          htmxListenerCount++;
+        }
+        return origAdd.apply(this, args);
+      };
+      (
+        window as unknown as { __getHtmxListenerCount: () => number }
+      ).__getHtmxListenerCount = () => htmxListenerCount;
+    });
+
+    const getCount = () =>
+      page.evaluate(() =>
+        (
+          window as unknown as { __getHtmxListenerCount: () => number }
+        ).__getHtmxListenerCount(),
+      );
+
+    await page.goto(`${PROD}/`);
+    const initialCount = await getCount();
+    expect(initialCount).toBeGreaterThan(0);
+
+    // Navbar swap
+    await page
+      .getByRole("navigation")
+      .getByRole("link", { name: "Writing" })
+      .click();
+    await page.waitForURL("**/posts");
+
+    // Full-body hx-boost swap to a post
+    const firstPost = page.locator("[data-post-card]").first();
+    const postHref = await firstPost.getAttribute("href");
+    await firstPost.click();
+    await page.waitForURL(`**${postHref}`);
+
+    // Another boosted navigation (back to archive via navbar, then second post)
+    await page
+      .getByRole("navigation")
+      .getByRole("link", { name: "Writing" })
+      .click();
+    await page.waitForURL("**/posts");
+    const secondPost = page.locator("[data-post-card]").nth(1);
+    const secondHref = await secondPost.getAttribute("href");
+    await secondPost.click();
+    await page.waitForURL(`**${secondHref}`);
+
+    expect(await getCount()).toBe(initialCount);
+  });
+});

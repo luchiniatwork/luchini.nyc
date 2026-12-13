@@ -51,6 +51,23 @@ function analyticsScript(): string {
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', '${GA4_MEASUREMENT_ID}');
+
+    // Track in-site HTMX navigations (hx-boost, hx-target swaps, and browser history restore)
+    (function() {
+      var lastTrackedPath = window.location.pathname + window.location.search;
+      function trackPageView() {
+        var currentPath = window.location.pathname + window.location.search;
+        if (currentPath === lastTrackedPath) return;
+        lastTrackedPath = currentPath;
+        gtag('event', 'page_view', {
+          page_location: window.location.origin + currentPath,
+          page_path: currentPath,
+          page_title: document.title,
+        });
+      }
+      document.addEventListener('htmx:afterSettle', trackPageView);
+      document.addEventListener('htmx:historyRestore', trackPageView);
+    })();
   </script>`;
 }
 
@@ -104,8 +121,8 @@ export function layout(content: string, options: LayoutOptions = {}): string {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  ${enableAnalytics ? analyticsScript() : ""}
   <title>${safeTitle}</title>
+  ${enableAnalytics ? analyticsScript() : ""}
   <meta name="description" content="${safeDescription}">
   <meta name="author" content="${safeAuthor}">
   <meta name="keywords" content="Technology, Leadership, Clojure, Software Engineering, CTO">
@@ -157,6 +174,49 @@ export function layout(content: string, options: LayoutOptions = {}): string {
 
   <!-- HTMX -->
   <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+  <script>
+    // HTMX event handlers for smooth transitions (in <head> so hx-boost body swaps do not duplicate listeners)
+    document.addEventListener('htmx:beforeSwap', function() {
+      document.getElementById('main-content')?.classList.add('opacity-50');
+    });
+    document.addEventListener('htmx:afterSwap', function() {
+      document.getElementById('main-content')?.classList.remove('opacity-50');
+      updateActiveNavLink();
+      closeDrawer();
+    });
+
+    // Handle browser back/forward navigation (history restore)
+    document.addEventListener('htmx:historyRestore', function() {
+      document.getElementById('main-content')?.classList.remove('opacity-50');
+      updateActiveNavLink();
+      closeDrawer();
+    });
+
+    // Close mobile drawer after navigation
+    function closeDrawer() {
+      const drawer = document.getElementById('nav-drawer');
+      if (drawer) drawer.checked = false;
+    }
+
+    // Update active navigation link based on current URL
+    function updateActiveNavLink() {
+      const currentPath = window.location.pathname;
+      const navLinks = document.querySelectorAll('nav a[href], .drawer-side a[href]');
+
+      navLinks.forEach(link => {
+        const href = link.getAttribute('href');
+        const isActive = href === '/'
+          ? currentPath === '/'
+          : currentPath.startsWith(href);
+
+        if (isActive) {
+          link.classList.add('btn-active', 'text-secondary');
+        } else {
+          link.classList.remove('btn-active', 'text-secondary');
+        }
+      });
+    }
+  </script>
 </head>
 <body class="min-h-screen bg-base-100 text-base-content" hx-boost="true">
   <!-- Loading indicator -->
@@ -187,49 +247,6 @@ export function layout(content: string, options: LayoutOptions = {}): string {
     <!-- Mobile drawer sidebar -->
     ${mobileDrawer(currentPath)}
   </div>
-  
-  <script>
-    // HTMX event handlers for smooth transitions
-    document.body.addEventListener('htmx:beforeSwap', function(evt) {
-      document.getElementById('main-content')?.classList.add('opacity-50');
-    });
-    document.body.addEventListener('htmx:afterSwap', function(evt) {
-      document.getElementById('main-content')?.classList.remove('opacity-50');
-      updateActiveNavLink();
-      closeDrawer();
-    });
-    
-    // Handle browser back/forward navigation (history restore)
-    document.body.addEventListener('htmx:historyRestore', function(evt) {
-      document.getElementById('main-content')?.classList.remove('opacity-50');
-      updateActiveNavLink();
-    });
-    
-    // Close mobile drawer after navigation
-    function closeDrawer() {
-      const drawer = document.getElementById('nav-drawer');
-      if (drawer) drawer.checked = false;
-    }
-    
-    // Update active navigation link based on current URL
-    function updateActiveNavLink() {
-      const currentPath = window.location.pathname;
-      const navLinks = document.querySelectorAll('nav a[href], .drawer-side a[href]');
-      
-      navLinks.forEach(link => {
-        const href = link.getAttribute('href');
-        const isActive = href === '/' 
-          ? currentPath === '/' 
-          : currentPath.startsWith(href);
-        
-        if (isActive) {
-          link.classList.add('btn-active', 'text-secondary');
-        } else {
-          link.classList.remove('btn-active', 'text-secondary');
-        }
-      });
-    }
-  </script>
 </body>
 </html>`;
 }
