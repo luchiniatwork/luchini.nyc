@@ -71,25 +71,26 @@ Reject any draft that contains:
 
 ### LinkedIn
 
-- **Target length:** 150–300 words (~900–1,800 characters; hard API cap is
-  3,000 characters).
+- **Target length:** 100–160 words (~600–1,000 characters; hard API cap is
+  3,000 characters). Keep it to 3–4 short paragraphs — one sharp contrast or
+  story and one punch line. Do not cram every section of the blog post into a
+  wall of text.
 - **The fold (~first 210 characters):** LinkedIn truncates after ~2–3 lines
   behind "...see more". Put the hook — an anecdote opener, a stark contrast,
   or a yardstick fact — in those first two lines. No throat-clearing.
 - **Structure:**
-  1. **Opening beat (1–2 sentences):** Scene, tension, or bold claim.
-  2. **Middle (2–3 short paragraphs):** The concrete story or evidence from
-     the post, plus the mechanism/lesson.
+  1. **Opening beat (1–2 sentences):** Scene, tension, or stark contrast.
+  2. **Middle (1–2 short paragraphs):** The single sharpest story, yardstick,
+     or twist from the post.
   3. **Close (1 move):** Either a crisp takeaway or one genuine question back
      to the reader. Never both.
 - **Link placement (two supported modes):**
-  - `inline` (default): A clean final line after the takeaway — e.g.
-    `Full post: https://luchini.nyc/posts/<slug>` (or `I wrote the full story
-    here: ...`). Simple, transparent, no comment dependency.
-  - `first_comment`: Keep the main post link-free and drop the URL in a first
-    comment immediately after publishing (`LINKEDIN_CREATE_COMMENT_ON_POST`).
-    Use when you want pure-text feed distribution and don't mind an extra
-    API step.
+  - `first_comment` (**default**): Keep the main post URL-free to preserve
+    feed reach and drop the URL in a first comment immediately after
+    publishing (`LINKEDIN_CREATE_COMMENT_ON_POST`, e.g.
+    `Full post: https://luchini.nyc/posts/<slug>`).
+  - `inline` (optional): A clean final line in the main post after the
+    takeaway — use only when explicitly requested.
 - **Media:** Optional. Attach the post's `cover:` image if it adds value; do
   not attach stock imagery.
 
@@ -99,11 +100,15 @@ Reject any draft that contains:
   via `t.co` regardless of its actual length. Always verify character counts
   before publishing.
 - **Choose the format per post:**
-  - **Short thread (3–5 posts)** — default for essays, arguments, and stories
-    with a real narrative arc or multiple examples.
-  - **Single post + link reply (2 posts)** — best for a crisp single lesson
-    or a short updated repost.
-- **Thread skeleton:**
+  - **Single post + link reply (`format: single`, default):** One standalone,
+    URL-free post delivering the sharpest contrast or takeaway, followed by a
+    single short reply underneath with the link (`Full post:
+    https://luchini.nyc/posts/<slug>`). Minimal ceremony, still avoids
+    outbound-link throttling on Post 1.
+  - **Short thread (`format: thread`, 3–5 posts — rare fallback):** Use only
+    when there is genuinely too much going on in the post to fit a single
+    standalone beat.
+- **Fallback thread skeleton (when `format: thread`):**
   1. **Post 1 (Hook):** Must stand on its own if nobody clicks into the
      thread. No `1/5` prefix unless the list genuinely needs numbering; no
      "🧵👇". No URL in Post 1 (keeps the opener clean and avoids link-post
@@ -230,7 +235,8 @@ Mechanics & safety:
 - [ ] X posts are each ≤ 280 chars (URLs counted as 23 chars)
 - [ ] Threads posts are each ≤ 500 UTF-8 bytes; `topic_tag` (if used) has no
       periods or `&`
-- [ ] LinkedIn post is ≤ 3,000 chars (target 900–1,800)
+- [ ] LinkedIn post is ≤ 3,000 chars (target 100–160 words / ~600–1,000 chars;
+      default `linkMode: first_comment`)
 - [ ] Target URL `https://luchini.nyc/posts/<slug>` is live (HTTP 200) before
       publishing
 - [ ] Draft is explicitly approved by the author before any publish call

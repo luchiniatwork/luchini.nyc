@@ -86,12 +86,17 @@ Read before drafting (paths relative to the repository root):
      data point).
 4. **Draft all enabled platforms** into `docs/social/YYYY-MM-DD-slug.md`
    using the template in `docs/social/README.md`, with `status: draft`:
-   - **LinkedIn:** 150–300 words (~900–1,800 chars, max 3,000). Strong hook
-     in the first ~210 chars (before "...see more"). Short paragraphs, single
-     closing move. Respect `linkMode` (`inline` default, or `first_comment`).
-   - **X:** Short thread (3–5 posts) or single post + link reply. Keep Post 1
-     standalone and URL-free; put `https://luchini.nyc/posts/<slug>` in the
-     final post.
+   - **LinkedIn:** 100–160 words (~600–1,000 chars, max 3,000) — 3–4 short
+     paragraphs, one sharp contrast or story, one punch line (do not cram
+     every beat of the essay into the feed). Strong hook in the first ~210
+     chars (before "...see more"). Single closing move. Default `linkMode` is
+     `first_comment` (keep the main post URL-free and place the link in
+     `### LinkedIn first comment`; use `inline` only when requested).
+   - **X:** Default to `format: single` — one standalone, URL-free post
+     followed by one short reply underneath with the link (`Full post:
+     https://luchini.nyc/posts/<slug>`). Reserve a longer thread (3–5 posts,
+     `format: thread`) strictly as a fallback in the rare case when a post
+     genuinely has too much going on for a single standalone beat.
    - **Threads:** Single conversational post with `link_attachment`, or a 2–3
      post chain with link on the final post. Optional single `topicTag` (no
      periods or `&`).

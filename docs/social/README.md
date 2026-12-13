@@ -34,10 +34,10 @@ status: draft # draft | approved | partial | published
 platforms:
   linkedin:
     enabled: true
-    linkMode: inline # inline | first_comment
+    linkMode: first_comment # first_comment (default) | inline
   x:
     enabled: true
-    format: thread # single | thread
+    format: single # single (default: standalone post + link reply) | thread (rare fallback)
   threads:
     enabled: true
     format: single # single | chain
@@ -56,25 +56,23 @@ published:
 
 ## LinkedIn
 
-<150-300 words, standalone story/argument, link inline at the end or omitted if linkMode is first_comment>
+<100-160 words, 3-4 short paragraphs, standalone story/contrast, URL-free when linkMode is first_comment>
 
-### LinkedIn first comment (only if linkMode: first_comment)
+### LinkedIn first comment
 
-<Short pointer + https://luchini.nyc/posts/slug>
+Full post: https://luchini.nyc/posts/slug
 
 ## X
 
 ### Post 1
 
-<Hook <= 280 chars; standalone, no URL>
+<Standalone hook/takeaway <= 280 chars; no URL>
 
 ### Post 2
 
-<Story / tension / yardstick detail <= 280 chars>
+Full post: https://luchini.nyc/posts/slug
 
-### Post 3
-
-<Takeaway + https://luchini.nyc/posts/slug <= 280 chars (URL counts as 23)>
+<!-- Fallback only when format: thread (rare): expand Posts 1..N-1 with beats and put the URL in Post N -->
 
 ## Threads
 
@@ -86,11 +84,21 @@ published:
 
 ### LinkedIn (Wave 2)
 
-<Second angle from the same post>
+<100-160 words; second angle from the same post>
+
+#### LinkedIn first comment (Wave 2)
+
+Full piece: https://luchini.nyc/posts/slug
 
 ### X (Wave 2)
 
-<Single sharp post + link reply, or 2-3 post micro-thread>
+#### Post 1
+
+<Single standalone post <= 280 chars; no URL>
+
+#### Post 2
+
+Full piece: https://luchini.nyc/posts/slug
 
 ### Threads (Wave 2)
 
