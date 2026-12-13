@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-14-everybody-is-a-manager-now.md
 url: https://luchini.nyc/posts/everybody-is-a-manager-now
 targetDate: 2026-12-14
-status: draft
+status: approved
 platforms:
   linkedin:
     enabled: true
@@ -11,7 +11,7 @@ platforms:
     enabled: true
     format: single
   threads:
-    enabled: true
+    enabled: false
     format: single
     topicTag: "management"
 published:
