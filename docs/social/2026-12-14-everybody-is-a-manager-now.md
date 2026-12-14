@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-14-everybody-is-a-manager-now.md
 url: https://luchini.nyc/posts/everybody-is-a-manager-now
 targetDate: 2026-12-14
-status: approved
+status: partial
 platforms:
   linkedin:
     enabled: true
@@ -15,7 +15,11 @@ platforms:
     format: single
     topicTag: "management"
 published:
-  linkedin: null
+  linkedin:
+    id: "urn:li:share:7538242009397084160"
+    commentId: "7538242047745482752"
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7538242009397084160"
+    publishedAt: "2026-12-14T14:02:29Z"
   x: null
   threads: null
   wave2: null
@@ -101,4 +105,6 @@ This time, the lag is not adoption — it is building the management muscle.
 ## Publish log
 
 <!-- Populated automatically when published via Composio -->
-- Not yet published.
+- 2026-12-14T14:02:29Z — **LinkedIn (Wave 1):** Published post `urn:li:share:7538242009397084160` + first comment `7538242047745482752` — https://www.linkedin.com/feed/update/urn:li:share:7538242009397084160
+- 2026-12-14T14:02:54Z — **X (Wave 1):** Failed (`HTTP 402 Payment Required`: `credits depleted`; billing URL: https://console.x.com). Not posted; safe to retry once credits are replenished.
+- 2026-12-14T17:09:10Z — **X (Wave 1 retry):** Still failing with `HTTP 402 Payment Required` (`credits depleted`; `https://api.x.com/2/problems/credits-depleted`) on account `twitter_tchai-len` (`@tiagoluchini`). Not posted.
