@@ -27,7 +27,7 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
   - `2026-12-14-everybody-is-a-manager-now.md`
   - `2026-12-17-we-dont-have-a-word-for-what-models-are.md`
 - **Scheduled test fixture (1):** `2099-01-01-scheduled-test-fixture.md`
-- **New Post Outlines (8):** imported from Notion (*Tiago’s Scratchpad*) into `docs/outlines/` on 2026-12-12 (cataloged below).
+- **New Post Outlines (9):** 8 imported from Notion (*Tiago’s Scratchpad*) into `docs/outlines/` on 2026-12-12, plus 1 drafted from internal team sessions on 2026-12-15 (cataloged below).
 - **Legacy Drafts (30):** cataloged below across five tiers.
 
 ### Consolidation Actions Completed (2026-12-11)
@@ -50,9 +50,9 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ---
 
-## New Post Outlines — Imported from Notion (8)
+## New Post Outlines (9)
 
-Unpublished 2026 outlines imported from [Tiago’s Scratchpad](https://app.notion.com/p/Tiago-s-Scratchpad-1749f52e6e7b80d9896bf34f291a1e40) into `docs/outlines/`. *(Three outlines from that scratchpad are already scheduled or published: "The Agent That Decided My Engineer Was a Bot" is published as `resources/templates/md/posts/2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`, "Everybody Is a Manager Now" is scheduled for `2026-12-14` as `resources/templates/md/posts/2026-12-14-everybody-is-a-manager-now.md`, and "We Don't Have a Word for What Models Are" is scheduled for `2026-12-17` as `resources/templates/md/posts/2026-12-17-we-dont-have-a-word-for-what-models-are.md`.)*
+Unpublished 2026 outlines — 8 imported from [Tiago’s Scratchpad](https://app.notion.com/p/Tiago-s-Scratchpad-1749f52e6e7b80d9896bf34f291a1e40) in Notion plus 1 added from internal engineering discussions into `docs/outlines/`. *(Three outlines from that scratchpad are already scheduled or published: "The Agent That Decided My Engineer Was a Bot" is published as `resources/templates/md/posts/2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`, "Everybody Is a Manager Now" is scheduled for `2026-12-14` as `resources/templates/md/posts/2026-12-14-everybody-is-a-manager-now.md`, and "We Don't Have a Word for What Models Are" is scheduled for `2026-12-17` as `resources/templates/md/posts/2026-12-17-we-dont-have-a-word-for-what-models-are.md`.)*
 
 ### NextView Panel Series — Ranked by Priority (7 remaining)
 
@@ -68,11 +68,12 @@ Derived from the NextView Founder Roundtable *"Technical Leadership in the AI Er
 | 7 | [`docs/outlines/what-our-inference-bill-actually-looks-like.md`](outlines/what-our-inference-bill-actually-looks-like.md) | 1,500–2,000w | ⛔ Gated · Finance/board disclosure clearance | Radical transparency on inference economics — tokens per case, cost per case, margin reality, and inference-as-COGS. |
 | 8 | [`docs/outlines/sell-me-your-harness.md`](outlines/sell-me-your-harness.md) | 1,000–1,400w | Optional · No blockers | The 2026 hiring bar for every role: bring a personalized AI setup, know where it breaks, and teach the team something. |
 
-### Standalone 2026 Outlines (1)
+### Standalone 2026 Outlines (2)
 
 | Outline | Words (outline) | Origin | Thesis |
 | --- | ---: | --- | --- |
 | [`docs/outlines/mcp-first-the-agent-is-just-another-device.md`](outlines/mcp-first-the-agent-is-just-another-device.md) | ~513 | Sep 2026 Slack thread | Treat the AI agent as another device class: full functional coverage via tight, composable tools rather than 1:1 dashboard mapping — from mobile-first to MCP-first. |
+| [`docs/outlines/mcp-first-was-only-step-one.md`](outlines/mcp-first-was-only-step-one.md) | ~820 | Dec 2026 *AI Sharing is Caring* (companion to *MCP-First*) | *Agent-friendly* bolts tools onto a human app; *agent-first* is the discipline of architecting everything assuming an agent (driving another agent, driving another agent — "turtles all the way down") is in the driver's seat from day one. *(Draft in `resources/templates/md/posts/2026-12-15-mcp-first-was-only-step-one.md`, `draft: true`.)* |
 
 ---
 
