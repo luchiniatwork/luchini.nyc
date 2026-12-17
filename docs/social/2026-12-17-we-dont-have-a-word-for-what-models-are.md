@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-17-we-dont-have-a-word-for-what-models-are.md
 url: https://luchini.nyc/posts/we-dont-have-a-word-for-what-models-are
 targetDate: 2026-12-17
-status: approved
+status: published
 platforms:
   linkedin:
     enabled: true
@@ -15,8 +15,15 @@ platforms:
     format: single
     topicTag: ""
 published:
-  linkedin: null
-  x: null
+  linkedin:
+    id: "urn:li:share:7539453981643677696"
+    commentId: "7539453999717187584"
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7539453981643677696"
+    publishedAt: "2026-12-17T22:18:25Z"
+  x:
+    ids: ["2133688328159441174", "2133688342625575211"]
+    url: "https://x.com/tiagoluchini/status/2133688328159441174"
+    publishedAt: "2026-12-17T22:18:34Z"
   threads: null
   wave2: null
 ---
@@ -82,4 +89,6 @@ Full piece: https://luchini.nyc/posts/we-dont-have-a-word-for-what-models-are
 
 ## Publish log
 
-- Not yet published.
+- 2026-12-17T22:18:25Z — Wave 1 LinkedIn post published: `urn:li:share:7539453981643677696` (https://www.linkedin.com/feed/update/urn:li:share:7539453981643677696); first comment `7539453999717187584` added at 2026-12-17T22:18:29Z.
+- 2026-12-17T22:18:34Z — Wave 1 X post published: `2133688328159441174` (https://x.com/tiagoluchini/status/2133688328159441174); link reply `2133688342625575211` posted at 2026-12-17T22:18:37Z (https://x.com/tiagoluchini/status/2133688342625575211).
+- Threads: skipped (`threads.enabled: false`).
