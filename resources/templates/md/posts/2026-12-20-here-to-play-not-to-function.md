@@ -1,9 +1,9 @@
 ---
 title: "Here to play, not to function"
 layout: post
-date: 2026-12-18
+date: 2026-12-20
 tags: ["life", "philosophy", "spirituality"]
-draft: true
+draft: false
 ---
 
 For the last couple of years, I have been meditating on a question that refuses to sit quietly in the corner: how do you search for meaning in a universe that looks absurd and indifferent?
@@ -84,6 +84,6 @@ Play is not the opposite of seriousness. It is the opposite of acting only to pr
 
 This idea has stayed with me so stubbornly that I have decided to get *līlā* tattooed in Sanskrit — लीला — as a permanent reminder (and, honestly, a quiet nudge whenever I catch myself drifting back into pure function mode).
 
-![Līlā (लीला) in classical fine-line Sanskrit Devanagari script](2026-12-18-here-to-play-not-to-function/lila-sanskrit-tattoo.png)
+![Līlā (लीला) in classical fine-line Sanskrit Devanagari script](2026-12-20-here-to-play-not-to-function/lila-sanskrit-tattoo.png)
 
 If the universe is not waiting for your productivity report, what are you actually here to play?

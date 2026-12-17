@@ -1,0 +1,87 @@
+---
+post: resources/templates/md/posts/2026-12-20-here-to-play-not-to-function.md
+url: https://luchini.nyc/posts/here-to-play-not-to-function
+targetDate: 2026-12-20
+status: approved
+platforms:
+  linkedin:
+    enabled: true
+    linkMode: first_comment
+  x:
+    enabled: true
+    format: single
+  threads:
+    enabled: false
+    format: single
+    topicTag: ""
+published:
+  linkedin: null
+  x: null
+  threads: null
+  wave2: null
+---
+
+# Social: Here to play, not to function
+
+- **Angle (Wave 1):** Exhaustion never needs an excuse, yet useless joy always does — why Camus's absurdism still sneaks an artifact's blueprint in through the back door, and how Hindu philosophy's *līlā* (divine play, like breathing) reframes meaning without sacrificing seriousness.
+- **Angle (Wave 2, optional):** The catch in Isaac Asimov's 1980 short story "The Last Answer" — hand an achievement-wired mind pure eternity without deadlines, and it experiences purposeless play as Hell — paired with 23-minute octopus ball-bouncing and why "maturity" is often just cooling the annealing schedule too early.
+
+## LinkedIn
+
+Spend enough years building things and measuring progress, and you quietly absorb a rule: anything worth doing must justify itself through an outcome. Exhaustion never needs an excuse. Useless joy always does.
+
+For the last couple of years, I have been meditating on how to search for meaning in an absurd, silent universe. Even Camus's brave answer — imagine Sisyphus happy — still treats the absence of a cosmic blueprint as a void you have to grit your teeth through.
+
+Two thousand years ago, Hindu philosophy offered a quieter doorway out: līlā (लीला), or divine play. In the Brahma Sūtras, creation has no ulterior motive — Śaṅkara compared it to breathing. And as historian Johan Huizinga noted, play is not shallow; you play Bach on an organ, and actors perform a play.
+
+Play is not the opposite of seriousness. It is the opposite of acting only to prove you deserve to be here.
+
+### LinkedIn first comment
+
+Full post: https://luchini.nyc/posts/here-to-play-not-to-function
+
+## X
+
+### Post 1
+
+Exhaustion never needs an excuse. Useless joy always does.
+
+Hindu philosophy's answer to a silent universe is līlā (लीला) — divine play, like breathing. Not goofing off, just acting from overflow instead of lack.
+
+Play isn't the opposite of seriousness.
+
+### Post 2
+
+Full post: https://luchini.nyc/posts/here-to-play-not-to-function
+
+## Wave 2 (optional, +7 to +14 days)
+
+### LinkedIn (Wave 2)
+
+In 1980, Isaac Asimov wrote a short story called "The Last Answer." An atheist physicist dies and wakes up facing an eternal, near-omniscient entity that built the universe — uncertainty, entropy, and all — just to amuse itself.
+
+Its task for the physicist is simple: keep thinking and discovering new things forever. The physicist is horrified. Stripped of deadlines, scarcity, and applause, open-ended eternity feels like Hell — so he immediately invents a mission to destroy God.
+
+At the Seattle Aquarium, researchers watched a giant Pacific octopus jet water at a floating pill bottle against the tank current for 23 minutes straight, like bouncing a ball. Psychologist Alison Gopnik compares play to simulated annealing: high-temperature exploration that keeps a mind from getting stuck on a small local hill.
+
+What we call maturity is often just cooling the schedule too early. What is something you still do seriously with no outcome attached?
+
+#### LinkedIn first comment (Wave 2)
+
+Full piece: https://luchini.nyc/posts/here-to-play-not-to-function
+
+### X (Wave 2)
+
+#### Post 1
+
+In Asimov's "The Last Answer," a physicist dies and gets eternity to think and discover with no deadlines or praise. He calls it Hell and invents a mission to kill God.
+
+Total utility breaks us. Total play without finitude does too. Luckily our time here is finite.
+
+#### Post 2
+
+Full piece: https://luchini.nyc/posts/here-to-play-not-to-function
+
+## Publish log
+
+- Not yet published.

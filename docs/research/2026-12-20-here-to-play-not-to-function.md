@@ -1,8 +1,8 @@
 # Research: Here to Play, Not to Function (Līlā, Play, and Asimov's "The Last Answer")
 
-- Planned post: `2026-12-18-here-to-play-not-to-function` *(working date and slug — update when scheduled)*
+- Planned post: `2026-12-20-here-to-play-not-to-function` (scheduled for Sunday, December 20, 2026)
 - Archetype guess: **Personal essay** (meditation on meaning in an absurd universe + Instagram trigger -> Hindu *līlā* and the *prayojana* objection -> Western/biological backing from Huizinga, Watts, animal play, and explore–exploit -> Asimov's *"The Last Answer"* as the twist/stress test -> timeless philosophical/spiritual reflection).
-- Status: handed off (`resources/templates/md/posts/2026-12-18-here-to-play-not-to-function.md`, `draft: true`)
+- Status: scheduled (`2026-12-20`, `draft: false`)
 - Started: 2026-12-17
 
 ## Source spark (author's email)
