@@ -133,7 +133,7 @@ test.describe("production mode gates drafts", () => {
     await page.goto(`${PROD}/posts`);
 
     await expect(page.getByText("No posts published yet")).toHaveCount(0);
-    await expect(page.locator("[data-post-card]")).toHaveCount(18);
+    await expect(page.locator("[data-post-card]")).toHaveCount(20);
     // Drafts are excluded entirely in production, so no draft badges
     await expect(page.locator(".badge-warning")).toHaveCount(0);
   });
@@ -174,7 +174,7 @@ test.describe("production mode gates drafts", () => {
 
     const body = await response.text();
     expect(body).toContain("<rss");
-    expect((body.match(/<item>/g) ?? []).length).toBe(18);
+    expect((body.match(/<item>/g) ?? []).length).toBe(20);
     expect(body).not.toContain("we-gotta-stop-calling-it-community");
   });
 
@@ -211,6 +211,8 @@ test.describe("production mode gates drafts", () => {
     expect(prodBody).toContain("planning-is-a-guessing-game");
     expect(prodBody).toContain("the-email-to-everybody");
     expect(prodBody).toContain("digital-archeology");
+    expect(prodBody).toContain("everybody-is-a-manager-now");
+    expect(prodBody).toContain("we-dont-have-a-word-for-what-models-are");
 
     const devBody = await (await request.get(`${DEV}/sitemap.xml`)).text();
     expect(devBody).toContain("we-gotta-stop-calling-it-community");
@@ -245,7 +247,7 @@ test.describe("scheduled posts (future-dated)", () => {
   test("production archive excludes the fixture", async ({ page }) => {
     await page.goto(`${PROD}/posts`);
 
-    await expect(page.locator("[data-post-card]")).toHaveCount(18);
+    await expect(page.locator("[data-post-card]")).toHaveCount(20);
     await expect(page.getByText("Scheduled Test Fixture")).toHaveCount(0);
     await expect(page.locator(".badge-info")).toHaveCount(0);
   });
@@ -260,7 +262,7 @@ test.describe("scheduled posts (future-dated)", () => {
   }) => {
     const prodFeed = await (await request.get(`${PROD}/feed.xml`)).text();
     expect(prodFeed).not.toContain("scheduled-test-fixture");
-    expect((prodFeed.match(/<item>/g) ?? []).length).toBe(18);
+    expect((prodFeed.match(/<item>/g) ?? []).length).toBe(20);
 
     const devFeed = await (await request.get(`${DEV}/feed.xml`)).text();
     expect(devFeed).toContain("scheduled-test-fixture");
