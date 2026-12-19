@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-21-mcp-first-the-agent-is-just-another-device.md
 url: https://luchini.nyc/posts/mcp-first-the-agent-is-just-another-device
 targetDate: 2026-12-21
-status: draft
+status: approved
 platforms:
   linkedin:
     enabled: true
