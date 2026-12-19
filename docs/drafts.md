@@ -23,13 +23,14 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
   - `2008-01-10-timeboxing-requires-brave-mentality-and-guts.md` (updated 2026-12-11)
   - `2007-11-09-the-email-to-everybody.md` (updated 2026-12-11)
   - `2007-08-03-imagination.md` (updated 2026-12-11)
-- **Scheduled (4):**
+- **Scheduled (5):**
   - `2026-12-14-everybody-is-a-manager-now.md`
   - `2026-12-17-we-dont-have-a-word-for-what-models-are.md`
   - `2026-12-21-mcp-first-the-agent-is-just-another-device.md`
   - `2026-12-23-social-capital-sacrifice.md`
+  - `2026-12-28-celebrate-but-capture.md`
 - **Scheduled test fixture (1):** `2099-01-01-scheduled-test-fixture.md`
-- **New Post Outlines (7):** 6 imported from Notion (*Tiago’s Scratchpad*) into `docs/outlines/` on 2026-12-12, plus 1 drafted from internal team sessions on 2026-12-15 (cataloged below).
+- **New Post Outlines (6):** 5 imported from Notion (*Tiago’s Scratchpad*) into `docs/outlines/` on 2026-12-12, plus 1 drafted from internal team sessions on 2026-12-15 (cataloged below).
 - **Legacy Drafts (30):** cataloged below across five tiers.
 
 ### Consolidation Actions Completed (2026-12-11)
@@ -52,18 +53,17 @@ Master inventory of every unpublished post in `resources/templates/md/posts/` (`
 
 ---
 
-## New Post Outlines (7)
+## New Post Outlines (6)
 
-Unpublished 2026 outlines — 6 imported from [Tiago’s Scratchpad](https://app.notion.com/p/Tiago-s-Scratchpad-1749f52e6e7b80d9896bf34f291a1e40) in Notion plus 1 added from internal engineering discussions into `docs/outlines/`. *(Five outlines from that scratchpad are already scheduled or published: "The Agent That Decided My Engineer Was a Bot" is published as `resources/templates/md/posts/2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`, "Everybody Is a Manager Now" is published as `resources/templates/md/posts/2026-12-14-everybody-is-a-manager-now.md`, "We Don't Have a Word for What Models Are" is published as `resources/templates/md/posts/2026-12-17-we-dont-have-a-word-for-what-models-are.md`, "MCP-first: the agent is just another device" is scheduled for `2026-12-21` as `resources/templates/md/posts/2026-12-21-mcp-first-the-agent-is-just-another-device.md`, and "Social capital sacrifice" is scheduled for `2026-12-23` as `resources/templates/md/posts/2026-12-23-social-capital-sacrifice.md`.)*
+Unpublished 2026 outlines — 5 imported from [Tiago’s Scratchpad](https://app.notion.com/p/Tiago-s-Scratchpad-1749f52e6e7b80d9896bf34f291a1e40) in Notion plus 1 added from internal engineering discussions into `docs/outlines/`. *(Six outlines from that scratchpad are already scheduled or published: "The Agent That Decided My Engineer Was a Bot" is published as `resources/templates/md/posts/2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`, "Everybody Is a Manager Now" is published as `resources/templates/md/posts/2026-12-14-everybody-is-a-manager-now.md`, "We Don't Have a Word for What Models Are" is published as `resources/templates/md/posts/2026-12-17-we-dont-have-a-word-for-what-models-are.md`, "MCP-first: the agent is just another device" is scheduled for `2026-12-21` as `resources/templates/md/posts/2026-12-21-mcp-first-the-agent-is-just-another-device.md`, "Social capital sacrifice" is scheduled for `2026-12-23` as `resources/templates/md/posts/2026-12-23-social-capital-sacrifice.md`, and "Celebrate, but capture" is scheduled for `2026-12-28` as `resources/templates/md/posts/2026-12-28-celebrate-but-capture.md`.)*
 
-### NextView Panel Series — Ranked by Priority (6 remaining)
+### NextView Panel Series — Ranked by Priority (5 remaining)
 
 Derived from the NextView Founder Roundtable *"Technical Leadership in the AI Era"*. Standing rule: **no scale metric without a unit and a cost attached.**
 
 | Priority | Outline | Target | Status / Gate | Thesis |
 | :---: | --- | --- | --- | --- |
 | 3 | [`docs/outlines/adversarial-agents-are-our-product.md`](outlines/adversarial-agents-are-our-product.md) | 2,000–2,500w | Authority · Needs legal-safe sanitization | Multi-agent adversarial verification on litigation (hours per case, millions of tokens, courtroom stakes) transfers directly to verifying agent-written code. |
-| 4 | [`docs/outlines/celebrate-but-capture.md`](outlines/celebrate-but-capture.md) | 1,500–2,000w | Ready · No blockers | When anyone can prototype and show customers, the org problem shifts from permission to signal triage. |
 | 5 | [`docs/outlines/babysitting-agents-is-the-new-manual-testing.md`](outlines/babysitting-agents-is-the-new-manual-testing.md) | 1,200–1,600w | Ready · No blockers | Persona-driven post-deploy smoke agents work, and babysitting them quietly reintroduces the manual QA they replaced. |
 | 6 | [`docs/outlines/we-converted-attorneys-into-pms.md`](outlines/we-converted-attorneys-into-pms.md) | 1,800–2,200w | ⛔ Gated · Resolution story & internal alignment | Ambiguity resolution is the scarce human function in an AI-native org; locating it in domain experts (litigators) instead of designers. |
 | 7 | [`docs/outlines/what-our-inference-bill-actually-looks-like.md`](outlines/what-our-inference-bill-actually-looks-like.md) | 1,500–2,000w | ⛔ Gated · Finance/board disclosure clearance | Radical transparency on inference economics — tokens per case, cost per case, margin reality, and inference-as-COGS. |
