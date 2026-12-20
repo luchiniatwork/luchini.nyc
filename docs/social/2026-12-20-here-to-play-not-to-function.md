@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-20-here-to-play-not-to-function.md
 url: https://luchini.nyc/posts/here-to-play-not-to-function
 targetDate: 2026-12-20
-status: approved
+status: published
 platforms:
   linkedin:
     enabled: true
@@ -15,8 +15,15 @@ platforms:
     format: single
     topicTag: ""
 published:
-  linkedin: null
-  x: null
+  linkedin:
+    id: "urn:li:share:7540416027080265728"
+    commentId: "7540416079697993728"
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7540416027080265728"
+    publishedAt: "2026-12-20T14:01:15Z"
+  x:
+    ids: ["2134650450053874171", "2134650455380680915"]
+    url: "https://x.com/tiagoluchini/status/2134650450053874171"
+    publishedAt: "2026-12-20T14:01:42Z"
   threads: null
   wave2: null
 ---
@@ -84,4 +91,6 @@ Full piece: https://luchini.nyc/posts/here-to-play-not-to-function
 
 ## Publish log
 
-- Not yet published.
+- 2026-12-20T14:01:15Z — Wave 1 LinkedIn post published: `urn:li:share:7540416027080265728` (https://www.linkedin.com/feed/update/urn:li:share:7540416027080265728); first comment `7540416079697993728` added at 2026-12-20T14:01:27Z.
+- 2026-12-20T14:01:42Z — Wave 1 X post published: `2134650450053874171` (https://x.com/tiagoluchini/status/2134650450053874171); link reply `2134650455380680915` posted at 2026-12-20T14:01:43Z (https://x.com/tiagoluchini/status/2134650455380680915).
+- Threads: skipped (`threads.enabled: false`).
