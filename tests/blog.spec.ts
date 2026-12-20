@@ -133,7 +133,7 @@ test.describe("production mode gates drafts", () => {
     await page.goto(`${PROD}/posts`);
 
     await expect(page.getByText("No posts published yet")).toHaveCount(0);
-    await expect(page.locator("[data-post-card]")).toHaveCount(20);
+    await expect(page.locator("[data-post-card]")).toHaveCount(21);
     // Drafts are excluded entirely in production, so no draft badges
     await expect(page.locator(".badge-warning")).toHaveCount(0);
   });
@@ -213,6 +213,7 @@ test.describe("production mode gates drafts", () => {
     expect(prodBody).toContain("digital-archeology");
     expect(prodBody).toContain("everybody-is-a-manager-now");
     expect(prodBody).toContain("we-dont-have-a-word-for-what-models-are");
+    expect(prodBody).toContain("here-to-play-not-to-function");
 
     const devBody = await (await request.get(`${DEV}/sitemap.xml`)).text();
     expect(devBody).toContain("we-gotta-stop-calling-it-community");
@@ -247,7 +248,7 @@ test.describe("scheduled posts (future-dated)", () => {
   test("production archive excludes the fixture", async ({ page }) => {
     await page.goto(`${PROD}/posts`);
 
-    await expect(page.locator("[data-post-card]")).toHaveCount(20);
+    await expect(page.locator("[data-post-card]")).toHaveCount(21);
     await expect(page.getByText("Scheduled Test Fixture")).toHaveCount(0);
     await expect(page.locator(".badge-info")).toHaveCount(0);
   });
