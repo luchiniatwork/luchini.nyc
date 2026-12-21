@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-21-mcp-first-the-agent-is-just-another-device.md
 url: https://luchini.nyc/posts/mcp-first-the-agent-is-just-another-device
 targetDate: 2026-12-21
-status: approved
+status: published
 platforms:
   linkedin:
     enabled: true
@@ -15,8 +15,15 @@ platforms:
     format: single
     topicTag: ""
 published:
-  linkedin: null
-  x: null
+  linkedin:
+    id: "urn:li:share:7540757270863790080"
+    commentId: "7540757319383678976"
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7540757270863790080"
+    publishedAt: "2026-12-21T12:37:14Z"
+  x:
+    ids: ["2134991679480381539", "2134991682311430495"]
+    url: "https://x.com/tiagoluchini/status/2134991679480381539"
+    publishedAt: "2026-12-21T12:37:37Z"
   threads: null
   wave2: null
 ---
@@ -88,4 +95,6 @@ Full piece: https://luchini.nyc/posts/mcp-first-the-agent-is-just-another-device
 
 ## Publish log
 
-- Not yet published.
+- 2026-12-21T12:37:14Z — Wave 1 LinkedIn post published: `urn:li:share:7540757270863790080` (https://www.linkedin.com/feed/update/urn:li:share:7540757270863790080); first comment `7540757319383678976` added at 2026-12-21T12:37:25Z.
+- 2026-12-21T12:37:37Z — Wave 1 X post published: `2134991679480381539` (https://x.com/tiagoluchini/status/2134991679480381539); link reply `2134991682311430495` posted at 2026-12-21T12:37:38Z (https://x.com/tiagoluchini/status/2134991682311430495).
+- Threads: skipped (`threads.enabled: false`).
