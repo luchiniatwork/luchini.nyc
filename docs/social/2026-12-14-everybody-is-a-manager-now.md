@@ -25,7 +25,16 @@ published:
     url: "https://x.com/tiagoluchini/status/2132540074805846503"
     publishedAt: "2026-12-14T18:16:00Z"
   threads: null
-  wave2: null
+  wave2:
+    linkedin:
+      id: "urn:li:share:7540778776251711488"
+      commentId: "7540778822875484160"
+      url: "https://www.linkedin.com/feed/update/urn:li:share:7540778776251711488"
+      publishedAt: "2026-12-21T14:02:41Z"
+    x:
+      ids: ["2135013200194159084", "2135013207622217776"]
+      url: "https://x.com/tiagoluchini/status/2135013200194159084"
+      publishedAt: "2026-12-21T14:03:09Z"
 ---
 
 # Social: Everybody is a manager now
@@ -112,3 +121,5 @@ This time, the lag is not adoption — it is building the management muscle.
 - 2026-12-14T14:02:54Z — **X (Wave 1):** Failed (`HTTP 402 Payment Required`: `credits depleted`; billing URL: https://console.x.com). Not posted; safe to retry once credits are replenished.
 - 2026-12-14T17:09:10Z — **X (Wave 1 retry):** Still failing with `HTTP 402 Payment Required` (`credits depleted`; `https://api.x.com/2/problems/credits-depleted`) on account `twitter_tchai-len` (`@tiagoluchini`). Not posted.
 - 2026-12-14T18:16:00Z — **X (Wave 1):** Published Post 1 `2132540074805846503` + reply Post 2 `2132540079646130292` — https://x.com/tiagoluchini/status/2132540074805846503
+- 2026-12-21T14:02:41Z — **LinkedIn (Wave 2):** Published post `urn:li:share:7540778776251711488` + first comment `7540778822875484160` — https://www.linkedin.com/feed/update/urn:li:share:7540778776251711488
+- 2026-12-21T14:03:09Z — **X (Wave 2):** Published Post 1 `2135013200194159084` + reply Post 2 `2135013207622217776` — https://x.com/tiagoluchini/status/2135013200194159084
