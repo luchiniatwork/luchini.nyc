@@ -1,8 +1,8 @@
 # Research: MCP-First Was Only Step One
 
-- Planned post: `2026-12-15-mcp-first-was-only-step-one`
+- Planned post: `2027-01-11-mcp-first-was-only-step-one` (pre-planned for Monday, January 11, 2027; companion to `2026-12-21-mcp-first-the-agent-is-just-another-device`)
 - Archetype guess: **Argument** (frustration hook -> why "agent-friendly" and "MCP-first" stop short -> honest skepticism on declarative UI -> what lives behind an agent-first layer -> turtles all the way down -> architectural discipline closing)
-- Status: ready to draft
+- Status: handed off (draft written at `resources/templates/md/posts/2027-01-11-mcp-first-was-only-step-one.md`, `draft: true`)
 - Started: 2026-12-15
 
 ## Research questions

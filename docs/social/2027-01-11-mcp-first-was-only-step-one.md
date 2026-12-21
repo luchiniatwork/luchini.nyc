@@ -1,7 +1,7 @@
 ---
-post: resources/templates/md/posts/2026-12-15-mcp-first-was-only-step-one.md
+post: resources/templates/md/posts/2027-01-11-mcp-first-was-only-step-one.md
 url: https://luchini.nyc/posts/mcp-first-was-only-step-one
-targetDate: 2026-12-15
+targetDate: 2027-01-11
 status: draft
 platforms:
   linkedin:

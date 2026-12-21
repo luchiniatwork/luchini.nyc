@@ -1,7 +1,7 @@
 ---
 title: "MCP-first was only step one"
 layout: post
-date: 2026-12-15
+date: 2027-01-11
 tags: ["technology", "software"]
 draft: true
 ---

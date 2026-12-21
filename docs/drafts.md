@@ -73,7 +73,7 @@ Derived from the NextView Founder Roundtable *"Technical Leadership in the AI Er
 
 | Outline | Words (outline) | Origin | Thesis |
 | --- | ---: | --- | --- |
-| [`docs/outlines/mcp-first-was-only-step-one.md`](outlines/mcp-first-was-only-step-one.md) | ~820 | Dec 2026 *AI Sharing is Caring* (companion to *MCP-First*) | *Agent-friendly* bolts tools onto a human app; *agent-first* is the discipline of architecting everything assuming an agent (driving another agent, driving another agent — "turtles all the way down") is in the driver's seat from day one. *(Draft in `resources/templates/md/posts/2026-12-15-mcp-first-was-only-step-one.md`, `draft: true`.)* |
+| [`docs/outlines/mcp-first-was-only-step-one.md`](outlines/mcp-first-was-only-step-one.md) | ~820 | Dec 2026 *AI Sharing is Caring* (companion to *MCP-First*) | *Agent-friendly* bolts tools onto a human app; *agent-first* is the discipline of architecting everything assuming an agent (driving another agent, driving another agent — "turtles all the way down") is in the driver's seat from day one. *(Draft in `resources/templates/md/posts/2027-01-11-mcp-first-was-only-step-one.md`, `draft: true`, planned review `2027-01-11`.)* |
 
 ---
 
