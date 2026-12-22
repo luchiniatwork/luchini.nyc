@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-23-social-capital-sacrifice.md
 url: https://luchini.nyc/posts/social-capital-sacrifice
 targetDate: 2026-12-23
-status: draft
+status: approved
 platforms:
   linkedin:
     enabled: true
