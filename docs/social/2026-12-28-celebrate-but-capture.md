@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-28-celebrate-but-capture.md
 url: https://luchini.nyc/posts/celebrate-but-capture
 targetDate: 2026-12-28
-status: draft
+status: approved
 platforms:
   linkedin:
     enabled: true
@@ -24,7 +24,7 @@ published:
 # Social: Celebrate, but capture
 
 - **Angle (Wave 1):** Your go-to-market team just showed a prospect a clickable prototype of a product that does not exist — and the prospect loved it. When anyone can build in hours, the org problem shifts from permission to signal triage ("celebrate and capture" without shaming the builders).
-- **Angle (Wave 2, optional):** Shadow AI adds $670,000 per breach, yet locking down tools fails — comparing proactive paved roads (platform foundations + automated PII checkers) against reactive graduation (the rogue "Professor Oak" cookie-stealing script killed on the spot and turned into an MCP server's spec and eval).
+- **Angle (Wave 2, optional):** Shadow AI adds $670,000 per breach, yet locking down tools fails — comparing proactive paved roads (platform foundations + automated PII checkers) against reactive graduation (a fellow founder's rogue cookie-stealing script killed on the spot and turned into an MCP server's spec and eval).
 
 ## LinkedIn
 
@@ -34,7 +34,7 @@ This is normal now. And I must confess we did not get the balance right from day
 
 When anyone can prototype in an afternoon, the organizational problem stops being permission. It becomes signal triage.
 
-We run a biweekly all-hands called AI Boost to celebrate experiments in public, and Product owns the top of that funnel with two blunt questions: durable market signal, or one-engagement mirage?
+We run a monthly AI Boost all-hands to celebrate experiments — and build tools and agents with and for everyone across the org — while Product triages with two questions: durable market signal, or one-engagement mirage?
 
 How is your team separating real demand from the distraction of the week?
 
@@ -60,11 +60,11 @@ Full post: https://luchini.nyc/posts/celebrate-but-capture
 
 ### LinkedIn (Wave 2)
 
-A fellow founder on a panel told a story that made the whole room wince. Someone on his team built an unsanctioned tool — named Professor Oak — that stole the employee's browser cookie to speed up work across customer accounts.
+A fellow founder on a panel told a story that made the whole room wince. Someone on his team built an unsanctioned internal tool that stole the employee's browser cookie to speed up work across customer accounts.
 
 People loved it. Until someone switched tabs mid-workflow and a PDF for one customer landed inside a different customer's dashboard.
 
-He killed Professor Oak on the spot. Then he did the smart part: his engineers used it as the spec — and the eval — for their first official MCP server.
+He killed the tool on the spot. Then he did the smart part: his engineers used it as the spec — and the eval — for their first official MCP server.
 
 IBM measured high shadow AI adding $670,000 per breach on average. Whether you pave the road proactively with platform foundations and automated PII checkers, or graduate a rogue tool reactively, the rule-of-thumb is the same: retire the unsafe shortcut, keep the demand signal.
 
@@ -76,7 +76,7 @@ Full piece: https://luchini.nyc/posts/celebrate-but-capture
 
 #### Post 1
 
-Someone built a rogue tool ("Professor Oak") using stolen browser cookies — until one customer's PDF landed in another's dashboard.
+Someone built a rogue internal tool using stolen browser cookies — until one customer's PDF landed in another's dashboard.
 
 The founder killed it on the spot, then used it as the spec and eval for their official MCP server.
 

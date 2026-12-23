@@ -76,14 +76,14 @@
 
 ## Personal-evidence asks for the author
 
-1. **PII-checker abstraction level (from outline "To develop"):** How concrete should the description of the automated PII checkers be? Draft currently keeps it at an architectural/behavioral level (automated checks along the path from prototype to shareable environment that inspect for customer/plaintiff PII and medical data before anything leaves the sandbox — without naming internal tools, vendors, or implementation specifics). Confirm whether that level is right or if you want more/less detail.
-2. **Premise-liability example publishability (from outline "To develop"):** Confirm whether naming "premise liability" as a market/vertical Theo does not serve is publishable as-is, or if it should be anonymized to a generic adjacent vertical (e.g., "an adjacent practice area we do not serve").
-3. **Attribution of Professor Oak (Jeff Silver / Opus):** The outline notes *"credited: Opus's Professor Oak … (referenced, credited to Jeff)"*, while in Priority 1 (`2026-09-25-the-agent-that-decided-my-engineer-was-a-bot.md`, resolved 2026-12-11) you chose to anonymize Jeff Silver and Opus as "a fellow panelist". Because the Professor Oak story involves a real cross-customer PDF leak, the draft currently anonymizes Jeff Silver and Opus as "a fellow panelist" (keeping the "Professor Oak" nickname) for safety — confirm whether to keep it anonymized or credit Jeff Silver and Opus by name.
-4. **AI Boost details & personal mistake beat:** Confirm whether the draft's characterization of AI Boost (biweekly all-hands, open stage for "I wanted to do X, could AI have helped?", uncommon cross-functional pairings) and the premise-liability week ("a week gone" before recognizing it was outside our market) match how it actually happened — and whether you want to name Theo AI explicitly or keep it as "my company / our platform" (consistent with Priority 1).
+1. **PII-checker abstraction level (from outline "To develop"):** Resolved (2026-12-22) — kept at the architectural/behavioral level (no review edits requested on this section).
+2. **Premise-liability example publishability (from outline "To develop"):** Resolved (2026-12-22) — anonymized as "an adjacent legal practice area we do not actually serve" / "an out-of-market mirage".
+3. **Attribution of Professor Oak (Jeff Silver / Opus):** Resolved (2026-12-22) — both the panelist/company and the tool's name ("Professor Oak" / Pokémon) anonymized as "a fellow founder" and "a clever, unsanctioned internal tool".
+4. **AI Boost details:** Resolved (2026-12-22) — updated cadence from biweekly to **monthly**, and added that the team now builds tools and agents *with* and *for* everyone across the organization to empower them to do more.
 
 ## Open questions
 
-- None blocking for a `draft: true` first draft. All four items above are flagged clearly for Tiago's editorial review before publishing.
+- None blocking. Ready for final sign-off and promotion to `prod` ahead of Monday, `2026-12-28`.
 
 ## Handoff summary (fill last)
 
