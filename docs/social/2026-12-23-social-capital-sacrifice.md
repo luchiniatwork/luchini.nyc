@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-23-social-capital-sacrifice.md
 url: https://luchini.nyc/posts/social-capital-sacrifice
 targetDate: 2026-12-23
-status: approved
+status: published
 platforms:
   linkedin:
     enabled: true
@@ -15,8 +15,15 @@ platforms:
     format: single
     topicTag: ""
 published:
-  linkedin: null
-  x: null
+  linkedin:
+    id: "urn:li:share:7541293293125603328"
+    commentId: "7541293297189793792"
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7541293293125603328"
+    publishedAt: "2026-12-23T00:07:12Z"
+  x:
+    ids: ["2135527679939993686", "2135527684839002273"]
+    url: "https://x.com/tiagoluchini/status/2135527679939993686"
+    publishedAt: "2026-12-23T00:07:29Z"
   threads: null
   wave2: null
 ---
@@ -93,4 +100,6 @@ Full piece: https://luchini.nyc/posts/social-capital-sacrifice
 
 ## Publish log
 
-- Not yet published.
+- 2026-12-23T00:07:12Z — Wave 1 LinkedIn post published: `urn:li:share:7541293293125603328` (https://www.linkedin.com/feed/update/urn:li:share:7541293293125603328); first comment `7541293297189793792` added at 2026-12-23T00:07:12Z.
+- 2026-12-23T00:07:29Z — Wave 1 X post published: `2135527679939993686` (https://x.com/tiagoluchini/status/2135527679939993686); link reply `2135527684839002273` posted at 2026-12-23T00:07:31Z (https://x.com/tiagoluchini/status/2135527684839002273).
+- Threads: skipped (`threads.enabled: false`).
