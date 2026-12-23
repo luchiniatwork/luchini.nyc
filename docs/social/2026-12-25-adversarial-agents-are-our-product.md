@@ -2,7 +2,7 @@
 post: resources/templates/md/posts/2026-12-25-adversarial-agents-are-our-product.md
 url: https://luchini.nyc/posts/adversarial-agents-are-our-product
 targetDate: 2026-12-25
-status: draft
+status: approved
 platforms:
   linkedin:
     enabled: true
@@ -23,16 +23,16 @@ published:
 
 # Social: Adversarial agents are our product
 
-- **Angle (Wave 1):** Invisible adversarial verification on real lawsuits (5 million tokens, ~5–6 copies of *War and Peace*, $36–$72 per case vs. a $484/hour corporate litigator) transfers directly to agent-built software: separate verification from approval, and wire verifiers to dismantle the work instead of flattering it.
+- **Angle (Wave 1):** Invisible adversarial agents running from hours to days on real lawsuits (millions, sometimes billions, of tokens catching "needle in a haystack" factual contradictions) transfer directly to agent-built software: separate verification from approval, and wire verifiers to dismantle the work instead of flattering it.
 - **Angle (Wave 2, optional):** Verification depth is a budget decision, not a moral virtue — Faros AI found 3 to 14 critical bugs in every one of 28 human-"LGTM" PRs, yet without a severity cutoff their own AI reviewer ran 13 rounds on a docs PR and once looped all night until a VPN disconnect stopped it.
 
 ## LinkedIn
 
-We run AI agents across our product for hours per case, and our customers never see a single one of them.
+We run AI agents across our product from hours to days per case, and our customers never see a single one of them.
 
-We build AI for litigation defense, where misreading a lawsuit costs real money in a real courtroom. On a complex matter, adversarial agents burn roughly 5 million tokens (about five or six copies of War and Peace) arguing the case from opposing angles. At late-2026 uncached frontier list prices, that is $36 to $72 per case, or less than ten minutes of an average $484/hour corporate litigator.
+We build AI for litigation defense, where misreading a lawsuit costs real money in a real courtroom. On a complex matter, adversarial agents burn millions — sometimes billions — of tokens arguing the case from opposing angles. The most common catch? Factual contradictions buried across thousands of pages: the exact "needle in a haystack" tired humans and polite summaries blaze straight through.
 
-Running that pipeline taught us four lessons that map straight onto the AI code-review mess. Separate verification from approval (Bryan Helmkamp nailed this). Wire verifiers to break the work with receipts, because polite reviewers just produce "approval theater." Budget depth against blast radius. And keep humans on boundary judgment, not reading 800-line diffs.
+Running that pipeline taught us four lessons that map straight onto verifying AI-written code. Separate verification from approval. Wire verifiers to dismantle the work with hard evidence instead of producing "approval theater." Budget depth against blast radius. And keep humans on boundary judgment, not skimming 800-line diffs.
 
 Is your team designing verification as a system, or still throwing tired human "LGTM" clicks at a machine-speed firehose?
 
@@ -44,7 +44,7 @@ Full post: https://luchini.nyc/posts/adversarial-agents-are-our-product
 
 ### Post 1
 
-We run adversarial agents for hours on real lawsuits (~5M tokens, $36–$72/case vs. a $484/hr litigator), and our customers never see them.
+We run adversarial agents from hours to days on real lawsuits (millions, sometimes billions, of tokens), and our customers never see them.
 
 The code-review transfer is blunt: verification ≠ approval, and a verifier wired to break your diff beats a polite reviewer every time.
 
@@ -62,7 +62,7 @@ First, they replayed 28 merged pull requests that human reviewers had already st
 
 Then they hit the opposite failure mode. Without a severity cutoff matching the loop to the gate, an AI reviewer kept finding low-severity nits: a documentation PR went through 13 review rounds, and one review ran all night until a VPN disconnect finally killed it.
 
-Verification depth is not a virtue. It is a budget decision scaled to blast radius — fractions of a cent in CI for a docs tweak, a couple dollars for a bounded adversarial PR pass, and deep multi-round verification where auth, billing, or data integrity is on the line.
+Verification depth is not a virtue. It is a budget decision scaled to blast radius — pennies in CI for a docs tweak, a few dollars for a bounded adversarial PR pass, and deep multi-round verification where auth, billing, or data integrity is on the line.
 
 Where does your verification budget stop?
 

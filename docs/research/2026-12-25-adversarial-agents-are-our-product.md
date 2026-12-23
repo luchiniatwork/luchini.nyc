@@ -2,7 +2,7 @@
 
 - Planned post: `2026-12-25-adversarial-agents-are-our-product` (planned launch: Friday, 2026-12-25; NextView Panel Series, Priority 3 of 8)
 - Archetype guess: **Argument** (phenomenon → four transferable lessons with named evidence → refocus close), with a **Lesson**-style practitioner voice inside each numbered principle. Target set by outline: **2,000–2,500 words**.
-- Status: drafted (planned launch: 2026-12-25; `draft: true` awaiting Tuesday 2026-12-22 re-review)
+- Status: scheduled (2026-12-25; `draft: false`)
 - Started: 2026-12-12
 
 ## Research questions
