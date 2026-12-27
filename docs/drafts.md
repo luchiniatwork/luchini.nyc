@@ -64,7 +64,7 @@ Derived from the NextView Founder Roundtable *"Technical Leadership in the AI Er
 
 | Priority | Outline | Target | Status / Gate | Thesis |
 | :---: | --- | --- | --- | --- |
-| 5 | [`docs/outlines/babysitting-agents-is-the-new-manual-testing.md`](outlines/babysitting-agents-is-the-new-manual-testing.md) | 1,200–1,600w | Ready · No blockers | Persona-driven post-deploy smoke agents work, and babysitting them quietly reintroduces the manual QA they replaced. |
+| 5 | [`docs/outlines/babysitting-agents-is-the-new-manual-testing.md`](outlines/babysitting-agents-is-the-new-manual-testing.md) | 1,200–1,600w | Draft staged · Planned `2027-01-14` (review `2027-01-11`) | Persona-driven post-deploy smoke agents work, and babysitting them quietly reintroduces the manual QA they replaced. *(Draft in `resources/templates/md/posts/2027-01-14-babysitting-agents-is-the-new-manual-testing.md`, `draft: true`.)* |
 | 6 | [`docs/outlines/we-converted-attorneys-into-pms.md`](outlines/we-converted-attorneys-into-pms.md) | 1,800–2,200w | ⛔ Gated · Resolution story & internal alignment | Ambiguity resolution is the scarce human function in an AI-native org; locating it in domain experts (litigators) instead of designers. |
 | 7 | [`docs/outlines/what-our-inference-bill-actually-looks-like.md`](outlines/what-our-inference-bill-actually-looks-like.md) | 1,500–2,000w | ⛔ Gated · Finance/board disclosure clearance | Radical transparency on inference economics — tokens per case, cost per case, margin reality, and inference-as-COGS. |
 | 8 | [`docs/outlines/sell-me-your-harness.md`](outlines/sell-me-your-harness.md) | 1,000–1,400w | Optional · No blockers | The 2026 hiring bar for every role: bring a personalized AI setup, know where it breaks, and teach the team something. |
