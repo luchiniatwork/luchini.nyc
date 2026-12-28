@@ -2,7 +2,7 @@
 
 - Planned post: `2026-12-28-celebrate-but-capture` (scheduled for Monday, 2026-12-28; NextView Panel Series, Priority 4 of 8)
 - Archetype guess: **Lesson** (practitioner playbook: hook/scene → context → internal ritual & failure mode → framework → paved-road infrastructure → contrasting graduation path → closing Monday checklist)
-- Status: scheduled (`resources/templates/md/posts/2026-12-28-celebrate-but-capture.md`, `date: 2026-12-28`, `draft: false`)
+- Status: published (`resources/templates/md/posts/2026-12-28-celebrate-but-capture.md`, `date: 2026-12-28`, `draft: false` — split on 2026-12-28 so Part 1 focuses strictly on culture + signal triage, while security/paved-road/MCP graduation moved to companion draft `2027-02-08-pave-the-road-or-graduate-the-rogue-tool.md`)
 - Started: 2026-12-12
 
 ## Research questions

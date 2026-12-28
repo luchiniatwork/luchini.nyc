@@ -31,7 +31,7 @@ published:
 # Social: Celebrate, but capture
 
 - **Angle (Wave 1):** Your go-to-market team just showed a prospect a clickable prototype of a product that does not exist — and the prospect loved it. When anyone can build in hours, the org problem shifts from permission to signal triage ("celebrate and capture" without shaming the builders).
-- **Angle (Wave 2, optional):** Shadow AI adds $670,000 per breach, yet locking down tools fails — comparing proactive paved roads (platform foundations + automated PII checkers) against reactive graduation (a fellow founder's rogue cookie-stealing script killed on the spot and turned into an MCP server's spec and eval).
+- **Angle (Wave 2, optional):** Campus "desire paths" as the lens for bottom-up AI prototypes — why most leaders never banned prototyping under pressure to roll out AI, why chasing every applause-worthy demo turns a roadmap into a yard sale, and how Product reads the grass before pouring concrete.
 
 ## LinkedIn
 
@@ -67,13 +67,13 @@ Full post: https://luchini.nyc/posts/celebrate-but-capture
 
 ### LinkedIn (Wave 2)
 
-A fellow founder on a panel told a story that made the whole room wince. Someone on his team built an unsanctioned internal tool that stole the employee's browser cookie to speed up work across customer accounts.
+Campus landscape planners have a wonderful name for the dirt trails students wear diagonally across pristine lawns: "desire paths."
 
-People loved it. Until someone switched tabs mid-workflow and a PDF for one customer landed inside a different customer's dashboard.
+Good planners do not yell at pedestrians for crossing the grass. They watch where people actually walk, pave the busiest shortcuts later, and block the ones cutting across fragile ground or beside railroad tracks — building a safer official route nearby.
 
-He killed the tool on the spot. Then he did the smart part: his engineers used it as the spec — and the eval — for their first official MCP server.
+Over the last eighteen months, bottom-up AI prototypes have become organizational desire paths. Plenty of leaders felt tempted to clamp down on non-engineers building demos, yet almost nobody did under heavy pressure to roll out AI. Instead, teams fell into the opposite trap: chasing every demo that got applause on a sales call until the roadmap turned into a yard sale.
 
-IBM measured high shadow AI adding $670,000 per breach on average. Whether you pave the road proactively with platform foundations and automated PII checkers, or graduate a rogue tool reactively, the rule-of-thumb is the same: retire the unsafe shortcut, keep the demand signal.
+Read the trail before you pour concrete. Which desire paths inside your company turned into real features — and which ones were just mirages?
 
 #### LinkedIn first comment (Wave 2)
 
@@ -83,11 +83,9 @@ Full piece: https://luchini.nyc/posts/celebrate-but-capture
 
 #### Post 1
 
-Someone built a rogue internal tool using stolen browser cookies — until one customer's PDF landed in another's dashboard.
+Campus planners call unofficial dirt trails across lawns "desire paths." You don't yell at students for crossing the grass — you watch where they walk before pouring concrete.
 
-The founder killed it on the spot, then used it as the spec and eval for their official MCP server.
-
-Kill the shortcut. Keep the signal.
+Bottom-up AI prototypes are organizational desire paths. Celebrate the builder. Triage the signal.
 
 #### Post 2
 
