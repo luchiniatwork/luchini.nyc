@@ -25,7 +25,16 @@ published:
     url: "https://x.com/tiagoluchini/status/2133688328159441174"
     publishedAt: "2026-12-17T22:18:34Z"
   threads: null
-  wave2: null
+  wave2:
+    linkedin:
+      id: "urn:li:share:7543677584723759104"
+      commentId: "7543677600808882177"
+      url: "https://www.linkedin.com/feed/update/urn:li:share:7543677584723759104"
+      publishedAt: "2026-12-29T14:01:31Z"
+    x:
+      ids: ["2137911924889125162", "2137911937191002127"]
+      url: "https://x.com/tiagoluchini/status/2137911924889125162"
+      publishedAt: "2026-12-29T14:01:38Z"
 ---
 
 # Social: We don't have a word for what models are
@@ -92,3 +101,5 @@ Full piece: https://luchini.nyc/posts/we-dont-have-a-word-for-what-models-are
 - 2026-12-17T22:18:25Z — Wave 1 LinkedIn post published: `urn:li:share:7539453981643677696` (https://www.linkedin.com/feed/update/urn:li:share:7539453981643677696); first comment `7539453999717187584` added at 2026-12-17T22:18:29Z.
 - 2026-12-17T22:18:34Z — Wave 1 X post published: `2133688328159441174` (https://x.com/tiagoluchini/status/2133688328159441174); link reply `2133688342625575211` posted at 2026-12-17T22:18:37Z (https://x.com/tiagoluchini/status/2133688342625575211).
 - Threads: skipped (`threads.enabled: false`).
+- 2026-12-29T14:01:31Z — Wave 2 LinkedIn post published: `urn:li:share:7543677584723759104` (https://www.linkedin.com/feed/update/urn:li:share:7543677584723759104); first comment `7543677600808882177` added at 2026-12-29T14:01:35Z.
+- 2026-12-29T14:01:38Z — Wave 2 X post published: `2137911924889125162` (https://x.com/tiagoluchini/status/2137911924889125162); link reply `2137911937191002127` posted at 2026-12-29T14:01:41Z (https://x.com/tiagoluchini/status/2137911937191002127).
