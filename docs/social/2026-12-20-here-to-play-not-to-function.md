@@ -25,7 +25,16 @@ published:
     url: "https://x.com/tiagoluchini/status/2134650450053874171"
     publishedAt: "2026-12-20T14:01:42Z"
   threads: null
-  wave2: null
+  wave2:
+    linkedin:
+      id: "urn:li:share:7544044854985809920"
+      commentId: "7544044875168759808"
+      url: "https://www.linkedin.com/feed/update/urn:li:share:7544044854985809920"
+      publishedAt: "2026-12-30T14:20:55Z"
+    x:
+      ids: ["2138279164499128362", "2138279185537749429"]
+      url: "https://x.com/tiagoluchini/status/2138279164499128362"
+      publishedAt: "2026-12-30T14:20:54Z"
 ---
 
 # Social: Here to play, not to function
@@ -94,3 +103,5 @@ Full piece: https://luchini.nyc/posts/here-to-play-not-to-function
 - 2026-12-20T14:01:15Z — Wave 1 LinkedIn post published: `urn:li:share:7540416027080265728` (https://www.linkedin.com/feed/update/urn:li:share:7540416027080265728); first comment `7540416079697993728` added at 2026-12-20T14:01:27Z.
 - 2026-12-20T14:01:42Z — Wave 1 X post published: `2134650450053874171` (https://x.com/tiagoluchini/status/2134650450053874171); link reply `2134650455380680915` posted at 2026-12-20T14:01:43Z (https://x.com/tiagoluchini/status/2134650455380680915).
 - Threads: skipped (`threads.enabled: false`).
+- 2026-12-30T14:20:55Z — Wave 2 LinkedIn post published: `urn:li:share:7544044854985809920` (https://www.linkedin.com/feed/update/urn:li:share:7544044854985809920); first comment `7544044875168759808` added at 2026-12-30T14:20:59Z.
+- 2026-12-30T14:20:54Z — Wave 2 X post published: `2138279164499128362` (https://x.com/tiagoluchini/status/2138279164499128362); link reply `2138279185537749429` posted at 2026-12-30T14:20:59Z (https://x.com/tiagoluchini/status/2138279185537749429).
