@@ -25,7 +25,16 @@ published:
     url: "https://x.com/tiagoluchini/status/2135527679939993686"
     publishedAt: "2026-12-23T00:07:29Z"
   threads: null
-  wave2: null
+  wave2:
+    linkedin:
+      id: "urn:li:share:7544040078340161536"
+      commentId: "7544040103778865152"
+      url: "https://www.linkedin.com/feed/update/urn:li:share:7544040078340161536"
+      publishedAt: "2026-12-30T14:01:50Z"
+    x:
+      ids: ["2138274389057536081", "2138274414172962888"]
+      url: "https://x.com/tiagoluchini/status/2138274389057536081"
+      publishedAt: "2026-12-30T14:01:50Z"
 ---
 
 # Social: Social capital sacrifice
@@ -103,3 +112,5 @@ Full piece: https://luchini.nyc/posts/social-capital-sacrifice
 - 2026-12-23T00:07:12Z — Wave 1 LinkedIn post published: `urn:li:share:7541293293125603328` (https://www.linkedin.com/feed/update/urn:li:share:7541293293125603328); first comment `7541293297189793792` added at 2026-12-23T00:07:12Z.
 - 2026-12-23T00:07:29Z — Wave 1 X post published: `2135527679939993686` (https://x.com/tiagoluchini/status/2135527679939993686); link reply `2135527684839002273` posted at 2026-12-23T00:07:31Z (https://x.com/tiagoluchini/status/2135527684839002273).
 - Threads: skipped (`threads.enabled: false`).
+- 2026-12-30T14:01:50Z — **LinkedIn (Wave 2):** Published post `urn:li:share:7544040078340161536` + first comment `7544040103778865152` (`2026-12-30T14:02:02Z`) — https://www.linkedin.com/feed/update/urn:li:share:7544040078340161536
+- 2026-12-30T14:01:50Z — **X (Wave 2):** Published Post 1 `2138274389057536081` + reply Post 2 `2138274414172962888` (`2026-12-30T14:02:02Z`) — https://x.com/tiagoluchini/status/2138274389057536081
